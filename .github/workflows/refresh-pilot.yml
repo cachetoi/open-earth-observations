@@ -1,0 +1,26 @@
+name: Public API monthly-count pilot
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 14 * * 1'
+permissions:
+  contents: read
+jobs:
+  collect:
+    # Off by default; repository administrator must approve and set this variable.
+    if: vars.ENABLE_DATA_REFRESH == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/collect_monthly.py --execute
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-monthly-count-review
+          path: refresh-output/
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "aerosols",
+    "name": "Aerosols",
+    "sphere": "Atmosphere",
+    "records": 633,
+    "countries": 8
+  },
+  {
+    "id": "air_temp_dailies",
+    "name": "Air Temperature \u2014 Daily",
+    "sphere": "Atmosphere",
+    "records": 60730,
+    "countries": 38
+  },
+  {
+    "id": "air_temp_monthlies",
+    "name": "Air Temperature \u2014 Monthly",
+    "sphere": "Atmosphere",
+    "records": 1841,
+    "countries": 22
+  },
+  {
+    "id": "air_temp_noons",
+    "name": "Air Temperature \u2014 Noon",
+    "sphere": "Atmosphere",
+    "records": 78718,
+    "countries": 51
+  },
+  {
+    "id": "air_temps",
+    "name": "Air Temperature",
+    "sphere": "Atmosphere",
+    "records": 4919682,
+    "countries": 59
+  },
+  {
+    "id": "barometric_pressure_noons",
+    "name": "Barometric Pressure Noons",
+    "sphere": "Atmosphere",
+    "records": 68347,
+    "countries": 37
+  },
+  {
+    "id": "barometric_pressures",
+    "name": "Barometric Pressure",
+    "sphere": "Atmosphere",
+    "records": 5075455,
+    "countries": 42
+  },
+  {
+    "id": "biometry_trees",
+    "name": "Tree Biometry",
+    "sphere": "Biosphere",
+    "records": 10651,
+    "countries": 65
+  },
+  {
+    "id": "carbon_cycle",
+    "name": "Carbon Cycle",
+    "sphere": "Biosphere",
+    "records": 114,
+    "countries": 6
+  },
+  {
+    "id": "conductivities",
+    "name": "Conductivities",
+    "sphere": "Hydrosphere",
+    "records": 3953,
+    "countries": 21
+  },
+  {
+    "id": "dissolved_oxygens",
+    "name": "Dissolved Oxygens",
+    "sphere": "Hydrosphere",
+    "records": 4866,
+    "countries": 19
+  },
+  {
+    "id": "eclipses",
+    "name": "Eclipses",
+    "sphere": "Atmosphere",
+    "records": 0,
+    "countries": 0
+  },
+  {
+    "id": "freshwater_macroinvertebrates",
+    "name": "Freshwater Macroinvertebrates",
+    "sphere": "Hydrosphere",
+    "records": 272,
+    "countries": 5
+  },
+  {
+    "id": "frost_tubes",
+    "name": "Frost Tubes",
+    "sphere": "Pedosphere",
+    "records": 247,
+    "countries": 5
+  },
+  {
+    "id": "graminoid_biomasses",
+    "name": "Graminoid Biomasses",
+    "sphere": "Biosphere",
+    "records": 576,
+    "countries": 5
+  },
+  {
+    "id": "greenings",
+    "name": "Green-up / Green-down",
+    "sphere": "Biosphere",
+    "records": 7350,
+    "countries": 17
+  },
+  {
+    "id": "humidities",
+    "name": "Humidity",
+    "sphere": "Atmosphere",
+    "records": 4897999,
+    "countries": 48
+  },
+  {
+    "id": "humidity_monthlies",
+    "name": "Humidity Monthlies",
+    "sphere": "Atmosphere",
+    "records": 2240,
+    "countries": 30
+  },
+  {
+    "id": "humidity_noons",
+    "name": "Humidity Noons",
+    "sphere": "Atmosphere",
+    "records": 68292,
+    "countries": 42
+  },
+  {
+    "id": "hydrology_alkalinities",
+    "name": "Hydrology Alkalinities",
+    "sphere": "Hydrosphere",
+    "records": 2666,
+    "countries": 21
+  },
+  {
+    "id": "hydrology_phs",
+    "name": "Water pH",
+    "sphere": "Hydrosphere",
+    "records": 5668,
+    "countries": 25
+  },
+  {
+    "id": "land_covers",
+    "name": "Land Covers",
+    "sphere": "Biosphere",
+    "records": 8138,
+    "countries": 60
+  },
+  {
+    "id": "mosquito_habitat_mapper",
+    "name": "Mosquito Habitat Mapper",
+    "sphere": "Biosphere",
+    "records": 1598,
+    "countries": 26
+  },
+  {
+    "id": "nitrates",
+    "name": "Nitrates",
+    "sphere": "Hydrosphere",
+    "records": 4248,
+    "countries": 22
+  },
+  {
+    "id": "phenological_gardens",
+    "name": "Phenological Gardens",
+    "sphere": "Biosphere",
+    "records": 53,
+    "countries": 3
+  },
+  {
+    "id": "precipitation_monthlies",
+    "name": "Precipitation Monthlies",
+    "sphere": "Atmosphere",
+    "records": 803,
+    "countries": 20
+  },
+  {
+    "id": "precipitations",
+    "name": "Precipitations",
+    "sphere": "Atmosphere",
+    "records": 59383,
+    "countries": 47
+  },
+  {
+    "id": "salinities",
+    "name": "Salinities",
+    "sphere": "Hydrosphere",
+    "records": 3352,
+    "countries": 13
+  },
+  {
+    "id": "sky_condition_noons",
+    "name": "Sky Conditions at Noon",
+    "sphere": "Atmosphere",
+    "records": 44840,
+    "countries": 88
+  },
+  {
+    "id": "sky_conditions",
+    "name": "Sky Conditions / Clouds",
+    "sphere": "Atmosphere",
+    "records": 128255,
+    "countries": 99
+  },
+  {
+    "id": "snowpacks",
+    "name": "Snowpacks",
+    "sphere": "Atmosphere",
+    "records": 8578,
+    "countries": 42
+  },
+  {
+    "id": "soil_characterizations",
+    "name": "Soil Characterizations",
+    "sphere": "Pedosphere",
+    "records": 0,
+    "countries": 0
+  },
+  {
+    "id": "soil_densities",
+    "name": "Soil Densities",
+    "sphere": "Pedosphere",
+    "records": 45,
+    "countries": 5
+  },
+  {
+    "id": "soil_fertilities",
+    "name": "Soil Fertilities",
+    "sphere": "Pedosphere",
+    "records": 121,
+    "countries": 5
+  },
+  {
+    "id": "soil_infiltrations",
+    "name": "Soil Infiltrations",
+    "sphere": "Pedosphere",
+    "records": 1035,
+    "countries": 2
+  },
+  {
+    "id": "soil_layer_descriptions",
+    "name": "Soil Layer Descriptions",
+    "sphere": "Pedosphere",
+    "records": 307,
+    "countries": 17
+  },
+  {
+    "id": "soil_moisture_for_smap",
+    "name": "Soil Moisture for SMAP",
+    "sphere": "Pedosphere",
+    "records": 758,
+    "countries": 7
+  },
+  {
+    "id": "soil_moisture_via_gravimetrics",
+    "name": "Soil Moisture Via Gravimetrics",
+    "sphere": "Pedosphere",
+    "records": 1555,
+    "countries": 11
+  },
+  {
+    "id": "soil_particle_size_distributions",
+    "name": "Soil Particle Size Distributions",
+    "sphere": "Pedosphere",
+    "records": 8,
+    "countries": 2
+  },
+  {
+    "id": "soil_phs",
+    "name": "Soil pH",
+    "sphere": "Pedosphere",
+    "records": 214,
+    "countries": 9
+  },
+  {
+    "id": "soil_temp_dailies",
+    "name": "Soil Temperature \u2014 Daily",
+    "sphere": "Pedosphere",
+    "records": 15488,
+    "countries": 5
+  },
+  {
+    "id": "soil_temp_monthlies",
+    "name": "Soil Temperature \u2014 Monthly",
+    "sphere": "Pedosphere",
+    "records": 434,
+    "countries": 3
+  },
+  {
+    "id": "soil_temp_noons",
+    "name": "Soil Temperature \u2014 Noon",
+    "sphere": "Pedosphere",
+    "records": 3640,
+    "countries": 14
+  },
+  {
+    "id": "soil_temp_sub_days",
+    "name": "Soil Temperature \u2014 Sub-daily",
+    "sphere": "Pedosphere",
+    "records": 13576,
+    "countries": 16
+  },
+  {
+    "id": "surface_temperature_noons",
+    "name": "Surface Temperature Noons",
+    "sphere": "Atmosphere",
+    "records": 5870,
+    "countries": 28
+  },
+  {
+    "id": "surface_temperatures",
+    "name": "Surface Temperatures",
+    "sphere": "Atmosphere",
+    "records": 9391,
+    "countries": 35
+  },
+  {
+    "id": "transparencies",
+    "name": "Water Transparency",
+    "sphere": "Hydrosphere",
+    "records": 4197,
+    "countries": 21
+  },
+  {
+    "id": "tree_heights",
+    "name": "Tree Height",
+    "sphere": "Biosphere",
+    "records": 10824,
+    "countries": 65
+  },
+  {
+    "id": "vegatation_covers",
+    "name": "Vegetation Cover",
+    "sphere": "Biosphere",
+    "records": 10632,
+    "countries": 65
+  },
+  {
+    "id": "volumetric_soil_moisture_monthlies",
+    "name": "Volumetric Soil Moisture Monthlies",
+    "sphere": "Pedosphere",
+    "records": 14,
+    "countries": 2
+  },
+  {
+    "id": "water_temperatures",
+    "name": "Water Temperatures",
+    "sphere": "Hydrosphere",
+    "records": 5565,
+    "countries": 30
+  },
+  {
+    "id": "water_vapor_noons",
+    "name": "Water Vapor Noons",
+    "sphere": "Atmosphere",
+    "records": 0,
+    "countries": 0
+  },
+  {
+    "id": "water_vapors",
+    "name": "Water Vapors",
+    "sphere": "Atmosphere",
+    "records": 0,
+    "countries": 0
+  },
+  {
+    "id": "winds",
+    "name": "Wind",
+    "sphere": "Atmosphere",
+    "records": 4968263,
+    "countries": 39
+  }
+]

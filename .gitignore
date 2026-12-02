@@ -1,0 +1,11 @@
+node_modules/
+.vercel/
+.env*
+!.env.example
+__pycache__/
+*.sqlite
+*.log
+Open_Earth_Observations_Offline.html
+
+refresh-output/
+Open_Earth_Observations_v0.3_Offline.html

@@ -1,0 +1,5 @@
+{
+  "countries": ["USA", "THA"],
+  "datasets": ["sky_conditions", "water_temperatures", "snowpacks"],
+  "months": ["previous-complete-month"]
+}

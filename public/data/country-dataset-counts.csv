@@ -1,0 +1,1373 @@
+CountryCode,Country,DatasetID,RecordCount,MeasuredFrom,MeasuredThrough
+SAU,Saudi Arabia,aerosols,435,2025-12-01,2026-11-30
+USA,United States,aerosols,91,2025-12-01,2026-11-30
+HRV,Croatia,aerosols,88,2025-12-01,2026-11-30
+CAN,Canada,aerosols,1,2025-12-01,2026-11-30
+GRC,Greece,aerosols,15,2025-12-01,2026-11-30
+OMN,Oman,aerosols,1,2025-12-01,2026-11-30
+ARM,Armenia,aerosols,1,2025-12-01,2026-11-30
+AUS,Australia,aerosols,1,2025-12-01,2026-11-30
+CZE,Czech Republic,air_temp_dailies,266,2025-12-01,2026-11-30
+EST,Estonia,air_temp_dailies,781,2025-12-01,2026-11-30
+ESP,Spain,air_temp_dailies,1487,2025-12-01,2026-11-30
+FIN,Finland,air_temp_dailies,303,2025-12-01,2026-11-30
+HRV,Croatia,air_temp_dailies,8830,2025-12-01,2026-11-30
+SAU,Saudi Arabia,air_temp_dailies,7887,2025-12-01,2026-11-30
+USA,United States,air_temp_dailies,30662,2025-12-01,2026-11-30
+UKR,Ukraine,air_temp_dailies,350,2025-12-01,2026-11-30
+PER,Peru,air_temp_dailies,512,2025-12-01,2026-11-30
+NZL,New Zealand,air_temp_dailies,363,2025-12-01,2026-11-30
+TWN,Taiwan,air_temp_dailies,1394,2025-12-01,2026-11-30
+GRC,Greece,air_temp_dailies,169,2025-12-01,2026-11-30
+DEU,Germany,air_temp_dailies,1030,2025-12-01,2026-11-30
+IRL,Ireland,air_temp_dailies,578,2025-12-01,2026-11-30
+ITA,Italy,air_temp_dailies,526,2025-12-01,2026-11-30
+OMN,Oman,air_temp_dailies,1231,2025-12-01,2026-11-30
+SVN,Slovenia,air_temp_dailies,1491,2025-12-01,2026-11-30
+LTU,Lithuania,air_temp_dailies,977,2025-12-01,2026-11-30
+CHL,Chile,air_temp_dailies,480,2025-12-01,2026-11-30
+MEX,Mexico,air_temp_dailies,353,2025-12-01,2026-11-30
+MKD,North Macedonia,air_temp_dailies,444,2025-12-01,2026-11-30
+FRA,France,air_temp_dailies,1,2025-12-01,2026-11-30
+JPN,Japan,air_temp_dailies,92,2025-12-01,2026-11-30
+BTN,Bhutan,air_temp_dailies,35,2025-12-01,2026-11-30
+CYP,Cyprus,air_temp_dailies,99,2025-12-01,2026-11-30
+CHE,Switzerland,air_temp_dailies,48,2025-12-01,2026-11-30
+THA,Thailand,air_temp_dailies,195,2025-12-01,2026-11-30
+MLT,Malta,air_temp_dailies,9,2025-12-01,2026-11-30
+POL,Poland,air_temp_dailies,28,2025-12-01,2026-11-30
+DOM,Dominican Republic,air_temp_dailies,32,2025-12-01,2026-11-30
+COL,Colombia,air_temp_dailies,8,2025-12-01,2026-11-30
+MDG,Madagascar,air_temp_dailies,35,2025-12-01,2026-11-30
+JOR,Jordan,air_temp_dailies,10,2025-12-01,2026-11-30
+IND,India,air_temp_dailies,2,2025-12-01,2026-11-30
+NGA,Nigeria,air_temp_dailies,6,2025-12-01,2026-11-30
+AUS,Australia,air_temp_dailies,11,2025-12-01,2026-11-30
+BRA,Brazil,air_temp_dailies,2,2025-12-01,2026-11-30
+GTM,Guatemala,air_temp_dailies,3,2025-12-01,2026-11-30
+NZL,New Zealand,air_temp_monthlies,12,2025-12-01,2026-11-30
+SAU,Saudi Arabia,air_temp_monthlies,249,2025-12-01,2026-11-30
+USA,United States,air_temp_monthlies,937,2025-12-01,2026-11-30
+TWN,Taiwan,air_temp_monthlies,34,2025-12-01,2026-11-30
+HRV,Croatia,air_temp_monthlies,279,2025-12-01,2026-11-30
+SVN,Slovenia,air_temp_monthlies,50,2025-12-01,2026-11-30
+LTU,Lithuania,air_temp_monthlies,32,2025-12-01,2026-11-30
+ESP,Spain,air_temp_monthlies,43,2025-12-01,2026-11-30
+DEU,Germany,air_temp_monthlies,35,2025-12-01,2026-11-30
+FIN,Finland,air_temp_monthlies,8,2025-12-01,2026-11-30
+EST,Estonia,air_temp_monthlies,23,2025-12-01,2026-11-30
+CHL,Chile,air_temp_monthlies,16,2025-12-01,2026-11-30
+MKD,North Macedonia,air_temp_monthlies,12,2025-12-01,2026-11-30
+ITA,Italy,air_temp_monthlies,14,2025-12-01,2026-11-30
+OMN,Oman,air_temp_monthlies,29,2025-12-01,2026-11-30
+UKR,Ukraine,air_temp_monthlies,11,2025-12-01,2026-11-30
+MEX,Mexico,air_temp_monthlies,11,2025-12-01,2026-11-30
+IRL,Ireland,air_temp_monthlies,17,2025-12-01,2026-11-30
+PER,Peru,air_temp_monthlies,15,2025-12-01,2026-11-30
+CZE,Czech Republic,air_temp_monthlies,8,2025-12-01,2026-11-30
+GRC,Greece,air_temp_monthlies,5,2025-12-01,2026-11-30
+DOM,Dominican Republic,air_temp_monthlies,1,2025-12-01,2026-11-30
+HRV,Croatia,air_temp_noons,10329,2025-12-01,2026-11-30
+LTU,Lithuania,air_temp_noons,1030,2025-12-01,2026-11-30
+SAU,Saudi Arabia,air_temp_noons,9961,2025-12-01,2026-11-30
+USA,United States,air_temp_noons,40104,2025-12-01,2026-11-30
+OMN,Oman,air_temp_noons,1669,2025-12-01,2026-11-30
+TWN,Taiwan,air_temp_noons,1716,2025-12-01,2026-11-30
+IRL,Ireland,air_temp_noons,1524,2025-12-01,2026-11-30
+ITA,Italy,air_temp_noons,693,2025-12-01,2026-11-30
+MEX,Mexico,air_temp_noons,357,2025-12-01,2026-11-30
+NZL,New Zealand,air_temp_noons,364,2025-12-01,2026-11-30
+EST,Estonia,air_temp_noons,908,2025-12-01,2026-11-30
+SVN,Slovenia,air_temp_noons,1833,2025-12-01,2026-11-30
+CYP,Cyprus,air_temp_noons,326,2025-12-01,2026-11-30
+CZE,Czech Republic,air_temp_noons,278,2025-12-01,2026-11-30
+POL,Poland,air_temp_noons,53,2025-12-01,2026-11-30
+ESP,Spain,air_temp_noons,1967,2025-12-01,2026-11-30
+GRC,Greece,air_temp_noons,170,2025-12-01,2026-11-30
+DEU,Germany,air_temp_noons,1060,2025-12-01,2026-11-30
+FRA,France,air_temp_noons,30,2025-12-01,2026-11-30
+MKD,North Macedonia,air_temp_noons,589,2025-12-01,2026-11-30
+BTN,Bhutan,air_temp_noons,85,2025-12-01,2026-11-30
+FIN,Finland,air_temp_noons,360,2025-12-01,2026-11-30
+JPN,Japan,air_temp_noons,166,2025-12-01,2026-11-30
+UKR,Ukraine,air_temp_noons,645,2025-12-01,2026-11-30
+CHL,Chile,air_temp_noons,527,2025-12-01,2026-11-30
+PER,Peru,air_temp_noons,562,2025-12-01,2026-11-30
+DOM,Dominican Republic,air_temp_noons,210,2025-12-01,2026-11-30
+CHE,Switzerland,air_temp_noons,161,2025-12-01,2026-11-30
+AUS,Australia,air_temp_noons,49,2025-12-01,2026-11-30
+BRA,Brazil,air_temp_noons,82,2025-12-01,2026-11-30
+THA,Thailand,air_temp_noons,484,2025-12-01,2026-11-30
+MLT,Malta,air_temp_noons,25,2025-12-01,2026-11-30
+COL,Colombia,air_temp_noons,82,2025-12-01,2026-11-30
+ISR,Israel,air_temp_noons,1,2025-12-01,2026-11-30
+URY,Uruguay,air_temp_noons,2,2025-12-01,2026-11-30
+IND,India,air_temp_noons,20,2025-12-01,2026-11-30
+ARG,Argentina,air_temp_noons,39,2025-12-01,2026-11-30
+MDG,Madagascar,air_temp_noons,132,2025-12-01,2026-11-30
+NLD,Netherlands,air_temp_noons,1,2025-12-01,2026-11-30
+JOR,Jordan,air_temp_noons,33,2025-12-01,2026-11-30
+KOR,Republic of Korea,air_temp_noons,2,2025-12-01,2026-11-30
+MUS,Mauritius,air_temp_noons,10,2025-12-01,2026-11-30
+SEN,Senegal,air_temp_noons,1,2025-12-01,2026-11-30
+CAN,Canada,air_temp_noons,1,2025-12-01,2026-11-30
+LIE,Liechtenstein,air_temp_noons,2,2025-12-01,2026-11-30
+GTM,Guatemala,air_temp_noons,22,2025-12-01,2026-11-30
+NGA,Nigeria,air_temp_noons,38,2025-12-01,2026-11-30
+UNKNOWN,Unknown country,air_temp_noons,2,2025-12-01,2026-11-30
+GHA,Ghana,air_temp_noons,6,2025-12-01,2026-11-30
+GBR,United Kingdom,air_temp_noons,2,2025-12-01,2026-11-30
+LKA,Sri Lanka,air_temp_noons,4,2025-12-01,2026-11-30
+BGD,Bangladesh,air_temp_noons,1,2025-12-01,2026-11-30
+CYP,Cyprus,air_temps,647,2025-12-01,2026-11-30
+DOM,Dominican Republic,air_temps,9784,2025-12-01,2026-11-30
+ESP,Spain,air_temps,110955,2025-12-01,2026-11-30
+FIN,Finland,air_temps,33753,2025-12-01,2026-11-30
+HRV,Croatia,air_temps,382358,2025-12-01,2026-11-30
+LTU,Lithuania,air_temps,2299,2025-12-01,2026-11-30
+MKD,North Macedonia,air_temps,944,2025-12-01,2026-11-30
+SAU,Saudi Arabia,air_temps,16956,2025-12-01,2026-11-30
+USA,United States,air_temps,3696029,2025-12-01,2026-11-30
+TWN,Taiwan,air_temps,86529,2025-12-01,2026-11-30
+OMN,Oman,air_temps,6176,2025-12-01,2026-11-30
+UKR,Ukraine,air_temps,996,2025-12-01,2026-11-30
+DEU,Germany,air_temps,69525,2025-12-01,2026-11-30
+CHL,Chile,air_temps,67238,2025-12-01,2026-11-30
+IRL,Ireland,air_temps,109131,2025-12-01,2026-11-30
+SVN,Slovenia,air_temps,162727,2025-12-01,2026-11-30
+ITA,Italy,air_temps,152050,2025-12-01,2026-11-30
+PER,Peru,air_temps,613,2025-12-01,2026-11-30
+THA,Thailand,air_temps,1518,2025-12-01,2026-11-30
+CZE,Czech Republic,air_temps,350,2025-12-01,2026-11-30
+NZL,New Zealand,air_temps,365,2025-12-01,2026-11-30
+JPN,Japan,air_temps,291,2025-12-01,2026-11-30
+COL,Colombia,air_temps,104,2025-12-01,2026-11-30
+EST,Estonia,air_temps,1053,2025-12-01,2026-11-30
+GBR,United Kingdom,air_temps,10,2025-12-01,2026-11-30
+MEX,Mexico,air_temps,2839,2025-12-01,2026-11-30
+MLT,Malta,air_temps,59,2025-12-01,2026-11-30
+FRA,France,air_temps,1870,2025-12-01,2026-11-30
+GRC,Greece,air_temps,170,2025-12-01,2026-11-30
+ISR,Israel,air_temps,33,2025-12-01,2026-11-30
+POL,Poland,air_temps,62,2025-12-01,2026-11-30
+BRA,Brazil,air_temps,972,2025-12-01,2026-11-30
+BTN,Bhutan,air_temps,108,2025-12-01,2026-11-30
+KWT,Kuwait,air_temps,3,2025-12-01,2026-11-30
+URY,Uruguay,air_temps,5,2025-12-01,2026-11-30
+ARG,Argentina,air_temps,61,2025-12-01,2026-11-30
+IND,India,air_temps,63,2025-12-01,2026-11-30
+MUS,Mauritius,air_temps,47,2025-12-01,2026-11-30
+JOR,Jordan,air_temps,56,2025-12-01,2026-11-30
+AUS,Australia,air_temps,117,2025-12-01,2026-11-30
+CHE,Switzerland,air_temps,278,2025-12-01,2026-11-30
+RUS,Russia,air_temps,2,2025-12-01,2026-11-30
+PAN,Panama,air_temps,1,2025-12-01,2026-11-30
+NGA,Nigeria,air_temps,107,2025-12-01,2026-11-30
+MDG,Madagascar,air_temps,139,2025-12-01,2026-11-30
+BOL,Bolivia,air_temps,2,2025-12-01,2026-11-30
+CAN,Canada,air_temps,6,2025-12-01,2026-11-30
+SEN,Senegal,air_temps,1,2025-12-01,2026-11-30
+KOR,Republic of Korea,air_temps,6,2025-12-01,2026-11-30
+NLD,Netherlands,air_temps,7,2025-12-01,2026-11-30
+BHR,Bahrain,air_temps,1,2025-12-01,2026-11-30
+GHA,Ghana,air_temps,6,2025-12-01,2026-11-30
+UNKNOWN,Unknown country,air_temps,2,2025-12-01,2026-11-30
+ZAF,South Africa,air_temps,4,2025-12-01,2026-11-30
+NPL,Nepal,air_temps,1,2025-12-01,2026-11-30
+AUT,Austria,air_temps,1,2025-12-01,2026-11-30
+GTM,Guatemala,air_temps,205,2025-12-01,2026-11-30
+LIE,Liechtenstein,air_temps,2,2025-12-01,2026-11-30
+LKA,Sri Lanka,air_temps,43,2025-12-01,2026-11-30
+BGD,Bangladesh,air_temps,2,2025-12-01,2026-11-30
+DEU,Germany,barometric_pressure_noons,1058,2025-12-01,2026-11-30
+EST,Estonia,barometric_pressure_noons,893,2025-12-01,2026-11-30
+HRV,Croatia,barometric_pressure_noons,8855,2025-12-01,2026-11-30
+USA,United States,barometric_pressure_noons,40250,2025-12-01,2026-11-30
+SAU,Saudi Arabia,barometric_pressure_noons,3975,2025-12-01,2026-11-30
+OMN,Oman,barometric_pressure_noons,474,2025-12-01,2026-11-30
+ESP,Spain,barometric_pressure_noons,1809,2025-12-01,2026-11-30
+TWN,Taiwan,barometric_pressure_noons,1765,2025-12-01,2026-11-30
+IRL,Ireland,barometric_pressure_noons,1550,2025-12-01,2026-11-30
+SVN,Slovenia,barometric_pressure_noons,1938,2025-12-01,2026-11-30
+FRA,France,barometric_pressure_noons,225,2025-12-01,2026-11-30
+CYP,Cyprus,barometric_pressure_noons,203,2025-12-01,2026-11-30
+GRC,Greece,barometric_pressure_noons,171,2025-12-01,2026-11-30
+MKD,North Macedonia,barometric_pressure_noons,575,2025-12-01,2026-11-30
+ITA,Italy,barometric_pressure_noons,701,2025-12-01,2026-11-30
+DOM,Dominican Republic,barometric_pressure_noons,727,2025-12-01,2026-11-30
+JPN,Japan,barometric_pressure_noons,154,2025-12-01,2026-11-30
+LTU,Lithuania,barometric_pressure_noons,859,2025-12-01,2026-11-30
+MEX,Mexico,barometric_pressure_noons,357,2025-12-01,2026-11-30
+UKR,Ukraine,barometric_pressure_noons,500,2025-12-01,2026-11-30
+FIN,Finland,barometric_pressure_noons,363,2025-12-01,2026-11-30
+CHL,Chile,barometric_pressure_noons,528,2025-12-01,2026-11-30
+CHE,Switzerland,barometric_pressure_noons,165,2025-12-01,2026-11-30
+BRA,Brazil,barometric_pressure_noons,51,2025-12-01,2026-11-30
+MLT,Malta,barometric_pressure_noons,23,2025-12-01,2026-11-30
+AUS,Australia,barometric_pressure_noons,1,2025-12-01,2026-11-30
+ISR,Israel,barometric_pressure_noons,1,2025-12-01,2026-11-30
+ARG,Argentina,barometric_pressure_noons,38,2025-12-01,2026-11-30
+COL,Colombia,barometric_pressure_noons,49,2025-12-01,2026-11-30
+JOR,Jordan,barometric_pressure_noons,38,2025-12-01,2026-11-30
+IND,India,barometric_pressure_noons,2,2025-12-01,2026-11-30
+CZE,Czech Republic,barometric_pressure_noons,31,2025-12-01,2026-11-30
+GBR,United Kingdom,barometric_pressure_noons,2,2025-12-01,2026-11-30
+LIE,Liechtenstein,barometric_pressure_noons,2,2025-12-01,2026-11-30
+GTM,Guatemala,barometric_pressure_noons,9,2025-12-01,2026-11-30
+NGA,Nigeria,barometric_pressure_noons,4,2025-12-01,2026-11-30
+LKA,Sri Lanka,barometric_pressure_noons,1,2025-12-01,2026-11-30
+DOM,Dominican Republic,barometric_pressures,51922,2025-12-01,2026-11-30
+ESP,Spain,barometric_pressures,110845,2025-12-01,2026-11-30
+FIN,Finland,barometric_pressures,34741,2025-12-01,2026-11-30
+HRV,Croatia,barometric_pressures,387958,2025-12-01,2026-11-30
+JPN,Japan,barometric_pressures,193,2025-12-01,2026-11-30
+USA,United States,barometric_pressures,3758203,2025-12-01,2026-11-30
+SAU,Saudi Arabia,barometric_pressures,7350,2025-12-01,2026-11-30
+BRA,Brazil,barometric_pressures,682,2025-12-01,2026-11-30
+OMN,Oman,barometric_pressures,631,2025-12-01,2026-11-30
+TWN,Taiwan,barometric_pressures,96530,2025-12-01,2026-11-30
+UKR,Ukraine,barometric_pressures,736,2025-12-01,2026-11-30
+LTU,Lithuania,barometric_pressures,892,2025-12-01,2026-11-30
+DEU,Germany,barometric_pressures,69557,2025-12-01,2026-11-30
+CHL,Chile,barometric_pressures,67876,2025-12-01,2026-11-30
+IRL,Ireland,barometric_pressures,113353,2025-12-01,2026-11-30
+SVN,Slovenia,barometric_pressures,184367,2025-12-01,2026-11-30
+ITA,Italy,barometric_pressures,163033,2025-12-01,2026-11-30
+CYP,Cyprus,barometric_pressures,425,2025-12-01,2026-11-30
+MKD,North Macedonia,barometric_pressures,868,2025-12-01,2026-11-30
+ISR,Israel,barometric_pressures,28,2025-12-01,2026-11-30
+MEX,Mexico,barometric_pressures,2834,2025-12-01,2026-11-30
+EST,Estonia,barometric_pressures,996,2025-12-01,2026-11-30
+MLT,Malta,barometric_pressures,34,2025-12-01,2026-11-30
+GRC,Greece,barometric_pressures,184,2025-12-01,2026-11-30
+FRA,France,barometric_pressures,20618,2025-12-01,2026-11-30
+ARG,Argentina,barometric_pressures,47,2025-12-01,2026-11-30
+AUS,Australia,barometric_pressures,29,2025-12-01,2026-11-30
+CHE,Switzerland,barometric_pressures,276,2025-12-01,2026-11-30
+TUR,TUR,barometric_pressures,2,2025-12-01,2026-11-30
+PRT,Portugal,barometric_pressures,1,2025-12-01,2026-11-30
+NGA,Nigeria,barometric_pressures,6,2025-12-01,2026-11-30
+THA,Thailand,barometric_pressures,13,2025-12-01,2026-11-30
+COL,Colombia,barometric_pressures,52,2025-12-01,2026-11-30
+JOR,Jordan,barometric_pressures,59,2025-12-01,2026-11-30
+CZE,Czech Republic,barometric_pressures,37,2025-12-01,2026-11-30
+IND,India,barometric_pressures,10,2025-12-01,2026-11-30
+GTM,Guatemala,barometric_pressures,58,2025-12-01,2026-11-30
+LIE,Liechtenstein,barometric_pressures,2,2025-12-01,2026-11-30
+RUS,Russia,barometric_pressures,1,2025-12-01,2026-11-30
+GBR,United Kingdom,barometric_pressures,3,2025-12-01,2026-11-30
+CAN,Canada,barometric_pressures,1,2025-12-01,2026-11-30
+LKA,Sri Lanka,barometric_pressures,2,2025-12-01,2026-11-30
+GRC,Greece,biometry_trees,245,2025-12-01,2026-11-30
+USA,United States,biometry_trees,3491,2025-12-01,2026-11-30
+SAU,Saudi Arabia,biometry_trees,1069,2025-12-01,2026-11-30
+IND,India,biometry_trees,177,2025-12-01,2026-11-30
+THA,Thailand,biometry_trees,1083,2025-12-01,2026-11-30
+BRA,Brazil,biometry_trees,428,2025-12-01,2026-11-30
+COL,Colombia,biometry_trees,27,2025-12-01,2026-11-30
+MEX,Mexico,biometry_trees,278,2025-12-01,2026-11-30
+AUS,Australia,biometry_trees,406,2025-12-01,2026-11-30
+FRA,France,biometry_trees,3,2025-12-01,2026-11-30
+ITA,Italy,biometry_trees,212,2025-12-01,2026-11-30
+GBR,United Kingdom,biometry_trees,407,2025-12-01,2026-11-30
+ARM,Armenia,biometry_trees,233,2025-12-01,2026-11-30
+IRL,Ireland,biometry_trees,10,2025-12-01,2026-11-30
+JPN,Japan,biometry_trees,7,2025-12-01,2026-11-30
+CAN,Canada,biometry_trees,35,2025-12-01,2026-11-30
+NLD,Netherlands,biometry_trees,13,2025-12-01,2026-11-30
+PHL,Philippines,biometry_trees,37,2025-12-01,2026-11-30
+NGA,Nigeria,biometry_trees,12,2025-12-01,2026-11-30
+ESP,Spain,biometry_trees,12,2025-12-01,2026-11-30
+CZE,Czech Republic,biometry_trees,9,2025-12-01,2026-11-30
+GTM,Guatemala,biometry_trees,76,2025-12-01,2026-11-30
+UGA,Uganda,biometry_trees,67,2025-12-01,2026-11-30
+LTU,Lithuania,biometry_trees,152,2025-12-01,2026-11-30
+SVN,Slovenia,biometry_trees,84,2025-12-01,2026-11-30
+MLT,Malta,biometry_trees,14,2025-12-01,2026-11-30
+UKR,Ukraine,biometry_trees,11,2025-12-01,2026-11-30
+BEL,Belgium,biometry_trees,2,2025-12-01,2026-11-30
+LKA,Sri Lanka,biometry_trees,3,2025-12-01,2026-11-30
+HRV,Croatia,biometry_trees,131,2025-12-01,2026-11-30
+POL,Poland,biometry_trees,511,2025-12-01,2026-11-30
+DEU,Germany,biometry_trees,285,2025-12-01,2026-11-30
+MDG,Madagascar,biometry_trees,40,2025-12-01,2026-11-30
+PER,Peru,biometry_trees,218,2025-12-01,2026-11-30
+ARG,Argentina,biometry_trees,149,2025-12-01,2026-11-30
+LVA,Latvia,biometry_trees,2,2025-12-01,2026-11-30
+KWT,Kuwait,biometry_trees,18,2025-12-01,2026-11-30
+PAN,Panama,biometry_trees,1,2025-12-01,2026-11-30
+HUN,Hungary,biometry_trees,1,2025-12-01,2026-11-30
+PRT,Portugal,biometry_trees,11,2025-12-01,2026-11-30
+CHE,Switzerland,biometry_trees,9,2025-12-01,2026-11-30
+ECU,Ecuador,biometry_trees,262,2025-12-01,2026-11-30
+TUR,TUR,biometry_trees,2,2025-12-01,2026-11-30
+OMN,Oman,biometry_trees,47,2025-12-01,2026-11-30
+ROU,Romania,biometry_trees,3,2025-12-01,2026-11-30
+ISR,Israel,biometry_trees,12,2025-12-01,2026-11-30
+MNG,Mongolia,biometry_trees,4,2025-12-01,2026-11-30
+TWN,Taiwan,biometry_trees,165,2025-12-01,2026-11-30
+PAK,Pakistan,biometry_trees,68,2025-12-01,2026-11-30
+MKD,North Macedonia,biometry_trees,2,2025-12-01,2026-11-30
+HND,Honduras,biometry_trees,1,2025-12-01,2026-11-30
+BTN,Bhutan,biometry_trees,17,2025-12-01,2026-11-30
+BEN,Benin,biometry_trees,2,2025-12-01,2026-11-30
+URY,Uruguay,biometry_trees,7,2025-12-01,2026-11-30
+MUS,Mauritius,biometry_trees,1,2025-12-01,2026-11-30
+SVK,Slovak Republic,biometry_trees,3,2025-12-01,2026-11-30
+EGY,Egypt,biometry_trees,1,2025-12-01,2026-11-30
+DOM,Dominican Republic,biometry_trees,62,2025-12-01,2026-11-30
+PRY,Paraguay,biometry_trees,1,2025-12-01,2026-11-30
+KEN,Kenya,biometry_trees,3,2025-12-01,2026-11-30
+NZL,New Zealand,biometry_trees,2,2025-12-01,2026-11-30
+MDA,Moldova,biometry_trees,1,2025-12-01,2026-11-30
+BHS,Bahamas,biometry_trees,1,2025-12-01,2026-11-30
+ZAF,South Africa,biometry_trees,2,2025-12-01,2026-11-30
+NOR,Norway,biometry_trees,3,2025-12-01,2026-11-30
+SAU,Saudi Arabia,carbon_cycle,59,2025-12-01,2026-11-30
+PHL,Philippines,carbon_cycle,1,2025-12-01,2026-11-30
+BRA,Brazil,carbon_cycle,1,2025-12-01,2026-11-30
+CAN,Canada,carbon_cycle,1,2025-12-01,2026-11-30
+THA,Thailand,carbon_cycle,49,2025-12-01,2026-11-30
+HRV,Croatia,carbon_cycle,3,2025-12-01,2026-11-30
+HRV,Croatia,conductivities,490,2025-12-01,2026-11-30
+SAU,Saudi Arabia,conductivities,2454,2025-12-01,2026-11-30
+OMN,Oman,conductivities,462,2025-12-01,2026-11-30
+USA,United States,conductivities,189,2025-12-01,2026-11-30
+JPN,Japan,conductivities,8,2025-12-01,2026-11-30
+ARG,Argentina,conductivities,9,2025-12-01,2026-11-30
+DEU,Germany,conductivities,33,2025-12-01,2026-11-30
+THA,Thailand,conductivities,206,2025-12-01,2026-11-30
+MKD,North Macedonia,conductivities,38,2025-12-01,2026-11-30
+URY,Uruguay,conductivities,2,2025-12-01,2026-11-30
+LKA,Sri Lanka,conductivities,3,2025-12-01,2026-11-30
+NPL,Nepal,conductivities,1,2025-12-01,2026-11-30
+GBR,United Kingdom,conductivities,17,2025-12-01,2026-11-30
+EST,Estonia,conductivities,2,2025-12-01,2026-11-30
+NLD,Netherlands,conductivities,20,2025-12-01,2026-11-30
+BHS,Bahamas,conductivities,1,2025-12-01,2026-11-30
+LTU,Lithuania,conductivities,2,2025-12-01,2026-11-30
+UKR,Ukraine,conductivities,3,2025-12-01,2026-11-30
+NZL,New Zealand,conductivities,1,2025-12-01,2026-11-30
+SVN,Slovenia,conductivities,4,2025-12-01,2026-11-30
+BRA,Brazil,conductivities,8,2025-12-01,2026-11-30
+HRV,Croatia,dissolved_oxygens,691,2025-12-01,2026-11-30
+SAU,Saudi Arabia,dissolved_oxygens,2468,2025-12-01,2026-11-30
+LTU,Lithuania,dissolved_oxygens,364,2025-12-01,2026-11-30
+OMN,Oman,dissolved_oxygens,500,2025-12-01,2026-11-30
+MKD,North Macedonia,dissolved_oxygens,54,2025-12-01,2026-11-30
+USA,United States,dissolved_oxygens,402,2025-12-01,2026-11-30
+JPN,Japan,dissolved_oxygens,14,2025-12-01,2026-11-30
+ARG,Argentina,dissolved_oxygens,9,2025-12-01,2026-11-30
+DEU,Germany,dissolved_oxygens,102,2025-12-01,2026-11-30
+COL,Colombia,dissolved_oxygens,6,2025-12-01,2026-11-30
+THA,Thailand,dissolved_oxygens,210,2025-12-01,2026-11-30
+PER,Peru,dissolved_oxygens,2,2025-12-01,2026-11-30
+URY,Uruguay,dissolved_oxygens,2,2025-12-01,2026-11-30
+NLD,Netherlands,dissolved_oxygens,22,2025-12-01,2026-11-30
+EST,Estonia,dissolved_oxygens,4,2025-12-01,2026-11-30
+UKR,Ukraine,dissolved_oxygens,3,2025-12-01,2026-11-30
+SVN,Slovenia,dissolved_oxygens,4,2025-12-01,2026-11-30
+BLZ,Belize,dissolved_oxygens,2,2025-12-01,2026-11-30
+BRA,Brazil,dissolved_oxygens,7,2025-12-01,2026-11-30
+ARG,Argentina,freshwater_macroinvertebrates,53,2025-12-01,2026-11-30
+USA,United States,freshwater_macroinvertebrates,145,2025-12-01,2026-11-30
+SAU,Saudi Arabia,freshwater_macroinvertebrates,53,2025-12-01,2026-11-30
+THA,Thailand,freshwater_macroinvertebrates,18,2025-12-01,2026-11-30
+NLD,Netherlands,freshwater_macroinvertebrates,3,2025-12-01,2026-11-30
+USA,United States,frost_tubes,181,2025-12-01,2026-11-30
+SAU,Saudi Arabia,frost_tubes,56,2025-12-01,2026-11-30
+OMN,Oman,frost_tubes,7,2025-12-01,2026-11-30
+ARM,Armenia,frost_tubes,1,2025-12-01,2026-11-30
+AUS,Australia,frost_tubes,2,2025-12-01,2026-11-30
+SAU,Saudi Arabia,graminoid_biomasses,567,2025-12-01,2026-11-30
+AUS,Australia,graminoid_biomasses,2,2025-12-01,2026-11-30
+USA,United States,graminoid_biomasses,1,2025-12-01,2026-11-30
+OMN,Oman,graminoid_biomasses,1,2025-12-01,2026-11-30
+HRV,Croatia,graminoid_biomasses,5,2025-12-01,2026-11-30
+LTU,Lithuania,greenings,809,2025-12-01,2026-11-30
+HRV,Croatia,greenings,876,2025-12-01,2026-11-30
+ITA,Italy,greenings,280,2025-12-01,2026-11-30
+SAU,Saudi Arabia,greenings,3063,2025-12-01,2026-11-30
+USA,United States,greenings,839,2025-12-01,2026-11-30
+BTN,Bhutan,greenings,45,2025-12-01,2026-11-30
+CHE,Switzerland,greenings,35,2025-12-01,2026-11-30
+DOM,Dominican Republic,greenings,1,2025-12-01,2026-11-30
+UKR,Ukraine,greenings,1209,2025-12-01,2026-11-30
+JPN,Japan,greenings,17,2025-12-01,2026-11-30
+SVN,Slovenia,greenings,147,2025-12-01,2026-11-30
+OMN,Oman,greenings,8,2025-12-01,2026-11-30
+SVK,Slovak Republic,greenings,4,2025-12-01,2026-11-30
+MLT,Malta,greenings,3,2025-12-01,2026-11-30
+CZE,Czech Republic,greenings,2,2025-12-01,2026-11-30
+THA,Thailand,greenings,10,2025-12-01,2026-11-30
+MKD,North Macedonia,greenings,2,2025-12-01,2026-11-30
+DOM,Dominican Republic,humidities,9724,2025-12-01,2026-11-30
+ESP,Spain,humidities,110736,2025-12-01,2026-11-30
+FIN,Finland,humidities,33745,2025-12-01,2026-11-30
+HRV,Croatia,humidities,380288,2025-12-01,2026-11-30
+SAU,Saudi Arabia,humidities,7267,2025-12-01,2026-11-30
+USA,United States,humidities,3694471,2025-12-01,2026-11-30
+TWN,Taiwan,humidities,85960,2025-12-01,2026-11-30
+OMN,Oman,humidities,3649,2025-12-01,2026-11-30
+UKR,Ukraine,humidities,728,2025-12-01,2026-11-30
+LTU,Lithuania,humidities,1295,2025-12-01,2026-11-30
+DEU,Germany,humidities,69528,2025-12-01,2026-11-30
+CHL,Chile,humidities,67215,2025-12-01,2026-11-30
+IRL,Ireland,humidities,109112,2025-12-01,2026-11-30
+ISR,Israel,humidities,21,2025-12-01,2026-11-30
+EST,Estonia,humidities,994,2025-12-01,2026-11-30
+SVN,Slovenia,humidities,161428,2025-12-01,2026-11-30
+ITA,Italy,humidities,152031,2025-12-01,2026-11-30
+MKD,North Macedonia,humidities,856,2025-12-01,2026-11-30
+THA,Thailand,humidities,752,2025-12-01,2026-11-30
+JPN,Japan,humidities,195,2025-12-01,2026-11-30
+PER,Peru,humidities,593,2025-12-01,2026-11-30
+CYP,Cyprus,humidities,490,2025-12-01,2026-11-30
+BRA,Brazil,humidities,870,2025-12-01,2026-11-30
+GRC,Greece,humidities,170,2025-12-01,2026-11-30
+MLT,Malta,humidities,58,2025-12-01,2026-11-30
+MEX,Mexico,humidities,2816,2025-12-01,2026-11-30
+FRA,France,humidities,1855,2025-12-01,2026-11-30
+COL,Colombia,humidities,130,2025-12-01,2026-11-30
+CZE,Czech Republic,humidities,101,2025-12-01,2026-11-30
+BTN,Bhutan,humidities,112,2025-12-01,2026-11-30
+URY,Uruguay,humidities,5,2025-12-01,2026-11-30
+ARG,Argentina,humidities,45,2025-12-01,2026-11-30
+AUS,Australia,humidities,136,2025-12-01,2026-11-30
+CHE,Switzerland,humidities,270,2025-12-01,2026-11-30
+NGA,Nigeria,humidities,75,2025-12-01,2026-11-30
+NZL,New Zealand,humidities,1,2025-12-01,2026-11-30
+MDG,Madagascar,humidities,138,2025-12-01,2026-11-30
+CRI,Costa Rica,humidities,1,2025-12-01,2026-11-30
+JOR,Jordan,humidities,61,2025-12-01,2026-11-30
+IND,India,humidities,10,2025-12-01,2026-11-30
+NLD,Netherlands,humidities,1,2025-12-01,2026-11-30
+GTM,Guatemala,humidities,53,2025-12-01,2026-11-30
+LIE,Liechtenstein,humidities,2,2025-12-01,2026-11-30
+RUS,Russia,humidities,1,2025-12-01,2026-11-30
+CAN,Canada,humidities,1,2025-12-01,2026-11-30
+NPL,Nepal,humidities,1,2025-12-01,2026-11-30
+MUS,Mauritius,humidities,6,2025-12-01,2026-11-30
+LKA,Sri Lanka,humidities,2,2025-12-01,2026-11-30
+SAU,Saudi Arabia,humidity_monthlies,126,2025-12-01,2026-11-30
+USA,United States,humidity_monthlies,1310,2025-12-01,2026-11-30
+ESP,Spain,humidity_monthlies,65,2025-12-01,2026-11-30
+TWN,Taiwan,humidity_monthlies,46,2025-12-01,2026-11-30
+CHL,Chile,humidity_monthlies,17,2025-12-01,2026-11-30
+HRV,Croatia,humidity_monthlies,291,2025-12-01,2026-11-30
+IRL,Ireland,humidity_monthlies,49,2025-12-01,2026-11-30
+DEU,Germany,humidity_monthlies,35,2025-12-01,2026-11-30
+SVN,Slovenia,humidity_monthlies,57,2025-12-01,2026-11-30
+ITA,Italy,humidity_monthlies,35,2025-12-01,2026-11-30
+BRA,Brazil,humidity_monthlies,15,2025-12-01,2026-11-30
+EST,Estonia,humidity_monthlies,24,2025-12-01,2026-11-30
+LTU,Lithuania,humidity_monthlies,42,2025-12-01,2026-11-30
+FIN,Finland,humidity_monthlies,12,2025-12-01,2026-11-30
+MKD,North Macedonia,humidity_monthlies,14,2025-12-01,2026-11-30
+MEX,Mexico,humidity_monthlies,11,2025-12-01,2026-11-30
+UKR,Ukraine,humidity_monthlies,17,2025-12-01,2026-11-30
+PER,Peru,humidity_monthlies,19,2025-12-01,2026-11-30
+OMN,Oman,humidity_monthlies,24,2025-12-01,2026-11-30
+GTM,Guatemala,humidity_monthlies,1,2025-12-01,2026-11-30
+MDG,Madagascar,humidity_monthlies,2,2025-12-01,2026-11-30
+COL,Colombia,humidity_monthlies,1,2025-12-01,2026-11-30
+JPN,Japan,humidity_monthlies,1,2025-12-01,2026-11-30
+AUS,Australia,humidity_monthlies,5,2025-12-01,2026-11-30
+GRC,Greece,humidity_monthlies,5,2025-12-01,2026-11-30
+CYP,Cyprus,humidity_monthlies,1,2025-12-01,2026-11-30
+DOM,Dominican Republic,humidity_monthlies,6,2025-12-01,2026-11-30
+FRA,France,humidity_monthlies,1,2025-12-01,2026-11-30
+THA,Thailand,humidity_monthlies,7,2025-12-01,2026-11-30
+CHE,Switzerland,humidity_monthlies,1,2025-12-01,2026-11-30
+EST,Estonia,humidity_noons,894,2025-12-01,2026-11-30
+HRV,Croatia,humidity_noons,8736,2025-12-01,2026-11-30
+LTU,Lithuania,humidity_noons,996,2025-12-01,2026-11-30
+MKD,North Macedonia,humidity_noons,562,2025-12-01,2026-11-30
+USA,United States,humidity_noons,39529,2025-12-01,2026-11-30
+CYP,Cyprus,humidity_noons,239,2025-12-01,2026-11-30
+GRC,Greece,humidity_noons,170,2025-12-01,2026-11-30
+CHL,Chile,humidity_noons,527,2025-12-01,2026-11-30
+IRL,Ireland,humidity_noons,1524,2025-12-01,2026-11-30
+SVN,Slovenia,humidity_noons,1699,2025-12-01,2026-11-30
+SAU,Saudi Arabia,humidity_noons,3971,2025-12-01,2026-11-30
+OMN,Oman,humidity_noons,1075,2025-12-01,2026-11-30
+ESP,Spain,humidity_noons,1807,2025-12-01,2026-11-30
+JPN,Japan,humidity_noons,150,2025-12-01,2026-11-30
+MEX,Mexico,humidity_noons,334,2025-12-01,2026-11-30
+TWN,Taiwan,humidity_noons,1698,2025-12-01,2026-11-30
+BTN,Bhutan,humidity_noons,85,2025-12-01,2026-11-30
+DEU,Germany,humidity_noons,1049,2025-12-01,2026-11-30
+FRA,France,humidity_noons,30,2025-12-01,2026-11-30
+UKR,Ukraine,humidity_noons,499,2025-12-01,2026-11-30
+ITA,Italy,humidity_noons,676,2025-12-01,2026-11-30
+FIN,Finland,humidity_noons,360,2025-12-01,2026-11-30
+PER,Peru,humidity_noons,557,2025-12-01,2026-11-30
+CHE,Switzerland,humidity_noons,159,2025-12-01,2026-11-30
+DOM,Dominican Republic,humidity_noons,210,2025-12-01,2026-11-30
+AUS,Australia,humidity_noons,65,2025-12-01,2026-11-30
+BRA,Brazil,humidity_noons,69,2025-12-01,2026-11-30
+THA,Thailand,humidity_noons,198,2025-12-01,2026-11-30
+COL,Colombia,humidity_noons,103,2025-12-01,2026-11-30
+MLT,Malta,humidity_noons,25,2025-12-01,2026-11-30
+CZE,Czech Republic,humidity_noons,35,2025-12-01,2026-11-30
+URY,Uruguay,humidity_noons,4,2025-12-01,2026-11-30
+ISR,Israel,humidity_noons,1,2025-12-01,2026-11-30
+ARG,Argentina,humidity_noons,35,2025-12-01,2026-11-30
+MDG,Madagascar,humidity_noons,132,2025-12-01,2026-11-30
+JOR,Jordan,humidity_noons,39,2025-12-01,2026-11-30
+IND,India,humidity_noons,2,2025-12-01,2026-11-30
+LIE,Liechtenstein,humidity_noons,2,2025-12-01,2026-11-30
+GTM,Guatemala,humidity_noons,9,2025-12-01,2026-11-30
+NGA,Nigeria,humidity_noons,30,2025-12-01,2026-11-30
+LKA,Sri Lanka,humidity_noons,1,2025-12-01,2026-11-30
+MUS,Mauritius,humidity_noons,6,2025-12-01,2026-11-30
+HRV,Croatia,hydrology_alkalinities,600,2025-12-01,2026-11-30
+SAU,Saudi Arabia,hydrology_alkalinities,1762,2025-12-01,2026-11-30
+MKD,North Macedonia,hydrology_alkalinities,54,2025-12-01,2026-11-30
+USA,United States,hydrology_alkalinities,22,2025-12-01,2026-11-30
+JPN,Japan,hydrology_alkalinities,12,2025-12-01,2026-11-30
+ARG,Argentina,hydrology_alkalinities,13,2025-12-01,2026-11-30
+DEU,Germany,hydrology_alkalinities,48,2025-12-01,2026-11-30
+COL,Colombia,hydrology_alkalinities,6,2025-12-01,2026-11-30
+THA,Thailand,hydrology_alkalinities,16,2025-12-01,2026-11-30
+LKA,Sri Lanka,hydrology_alkalinities,3,2025-12-01,2026-11-30
+NPL,Nepal,hydrology_alkalinities,1,2025-12-01,2026-11-30
+LTU,Lithuania,hydrology_alkalinities,2,2025-12-01,2026-11-30
+NLD,Netherlands,hydrology_alkalinities,1,2025-12-01,2026-11-30
+OMN,Oman,hydrology_alkalinities,104,2025-12-01,2026-11-30
+BHS,Bahamas,hydrology_alkalinities,1,2025-12-01,2026-11-30
+EST,Estonia,hydrology_alkalinities,1,2025-12-01,2026-11-30
+SVN,Slovenia,hydrology_alkalinities,5,2025-12-01,2026-11-30
+UKR,Ukraine,hydrology_alkalinities,3,2025-12-01,2026-11-30
+NZL,New Zealand,hydrology_alkalinities,1,2025-12-01,2026-11-30
+BLZ,Belize,hydrology_alkalinities,3,2025-12-01,2026-11-30
+BRA,Brazil,hydrology_alkalinities,8,2025-12-01,2026-11-30
+SAU,Saudi Arabia,hydrology_phs,2461,2025-12-01,2026-11-30
+LTU,Lithuania,hydrology_phs,381,2025-12-01,2026-11-30
+HRV,Croatia,hydrology_phs,896,2025-12-01,2026-11-30
+BTN,Bhutan,hydrology_phs,26,2025-12-01,2026-11-30
+MKD,North Macedonia,hydrology_phs,51,2025-12-01,2026-11-30
+OMN,Oman,hydrology_phs,679,2025-12-01,2026-11-30
+USA,United States,hydrology_phs,541,2025-12-01,2026-11-30
+JPN,Japan,hydrology_phs,43,2025-12-01,2026-11-30
+DEU,Germany,hydrology_phs,55,2025-12-01,2026-11-30
+CZE,Czech Republic,hydrology_phs,13,2025-12-01,2026-11-30
+SVN,Slovenia,hydrology_phs,8,2025-12-01,2026-11-30
+BRA,Brazil,hydrology_phs,28,2025-12-01,2026-11-30
+COL,Colombia,hydrology_phs,6,2025-12-01,2026-11-30
+ARG,Argentina,hydrology_phs,15,2025-12-01,2026-11-30
+THA,Thailand,hydrology_phs,390,2025-12-01,2026-11-30
+GTM,Guatemala,hydrology_phs,10,2025-12-01,2026-11-30
+URY,Uruguay,hydrology_phs,3,2025-12-01,2026-11-30
+LKA,Sri Lanka,hydrology_phs,3,2025-12-01,2026-11-30
+EST,Estonia,hydrology_phs,6,2025-12-01,2026-11-30
+NLD,Netherlands,hydrology_phs,19,2025-12-01,2026-11-30
+GBR,United Kingdom,hydrology_phs,12,2025-12-01,2026-11-30
+IRL,Ireland,hydrology_phs,6,2025-12-01,2026-11-30
+UKR,Ukraine,hydrology_phs,10,2025-12-01,2026-11-30
+BHS,Bahamas,hydrology_phs,1,2025-12-01,2026-11-30
+BLZ,Belize,hydrology_phs,5,2025-12-01,2026-11-30
+UKR,Ukraine,land_covers,399,2025-12-01,2026-11-30
+USA,United States,land_covers,5396,2025-12-01,2026-11-30
+TWN,Taiwan,land_covers,19,2025-12-01,2026-11-30
+IND,India,land_covers,45,2025-12-01,2026-11-30
+OMN,Oman,land_covers,205,2025-12-01,2026-11-30
+HRV,Croatia,land_covers,100,2025-12-01,2026-11-30
+THA,Thailand,land_covers,370,2025-12-01,2026-11-30
+BRA,Brazil,land_covers,158,2025-12-01,2026-11-30
+NPL,Nepal,land_covers,13,2025-12-01,2026-11-30
+GTM,Guatemala,land_covers,635,2025-12-01,2026-11-30
+JPN,Japan,land_covers,3,2025-12-01,2026-11-30
+ITA,Italy,land_covers,77,2025-12-01,2026-11-30
+IRL,Ireland,land_covers,3,2025-12-01,2026-11-30
+CAN,Canada,land_covers,4,2025-12-01,2026-11-30
+ESP,Spain,land_covers,16,2025-12-01,2026-11-30
+COL,Colombia,land_covers,2,2025-12-01,2026-11-30
+PHL,Philippines,land_covers,11,2025-12-01,2026-11-30
+SAU,Saudi Arabia,land_covers,42,2025-12-01,2026-11-30
+GEO,Georgia,land_covers,1,2025-12-01,2026-11-30
+KWT,Kuwait,land_covers,29,2025-12-01,2026-11-30
+PRT,Portugal,land_covers,7,2025-12-01,2026-11-30
+DEU,Germany,land_covers,46,2025-12-01,2026-11-30
+UGA,Uganda,land_covers,57,2025-12-01,2026-11-30
+BEL,Belgium,land_covers,4,2025-12-01,2026-11-30
+AUS,Australia,land_covers,19,2025-12-01,2026-11-30
+POL,Poland,land_covers,3,2025-12-01,2026-11-30
+NGA,Nigeria,land_covers,96,2025-12-01,2026-11-30
+LBR,Liberia,land_covers,8,2025-12-01,2026-11-30
+ARG,Argentina,land_covers,19,2025-12-01,2026-11-30
+SVN,Slovenia,land_covers,2,2025-12-01,2026-11-30
+ARM,Armenia,land_covers,129,2025-12-01,2026-11-30
+GBR,United Kingdom,land_covers,10,2025-12-01,2026-11-30
+KEN,Kenya,land_covers,6,2025-12-01,2026-11-30
+KOR,Republic of Korea,land_covers,58,2025-12-01,2026-11-30
+TUR,TUR,land_covers,14,2025-12-01,2026-11-30
+ROU,Romania,land_covers,1,2025-12-01,2026-11-30
+ECU,Ecuador,land_covers,13,2025-12-01,2026-11-30
+LKA,Sri Lanka,land_covers,10,2025-12-01,2026-11-30
+CZE,Czech Republic,land_covers,5,2025-12-01,2026-11-30
+GHA,Ghana,land_covers,1,2025-12-01,2026-11-30
+PAN,Panama,land_covers,8,2025-12-01,2026-11-30
+ZAF,South Africa,land_covers,3,2025-12-01,2026-11-30
+GRC,Greece,land_covers,9,2025-12-01,2026-11-30
+PER,Peru,land_covers,1,2025-12-01,2026-11-30
+MNG,Mongolia,land_covers,4,2025-12-01,2026-11-30
+BTN,Bhutan,land_covers,4,2025-12-01,2026-11-30
+URY,Uruguay,land_covers,11,2025-12-01,2026-11-30
+ISR,Israel,land_covers,6,2025-12-01,2026-11-30
+MEX,Mexico,land_covers,10,2025-12-01,2026-11-30
+EGY,Egypt,land_covers,6,2025-12-01,2026-11-30
+FRA,France,land_covers,1,2025-12-01,2026-11-30
+MDG,Madagascar,land_covers,5,2025-12-01,2026-11-30
+FIN,Finland,land_covers,2,2025-12-01,2026-11-30
+TGO,Togo,land_covers,3,2025-12-01,2026-11-30
+CRI,Costa Rica,land_covers,3,2025-12-01,2026-11-30
+LTU,Lithuania,land_covers,7,2025-12-01,2026-11-30
+NZL,New Zealand,land_covers,3,2025-12-01,2026-11-30
+PAK,Pakistan,land_covers,2,2025-12-01,2026-11-30
+RUS,Russia,land_covers,12,2025-12-01,2026-11-30
+BGD,Bangladesh,land_covers,2,2025-12-01,2026-11-30
+GTM,Guatemala,mosquito_habitat_mapper,334,2025-12-01,2026-11-30
+PHL,Philippines,mosquito_habitat_mapper,129,2025-12-01,2026-11-30
+NGA,Nigeria,mosquito_habitat_mapper,49,2025-12-01,2026-11-30
+USA,United States,mosquito_habitat_mapper,169,2025-12-01,2026-11-30
+MDG,Madagascar,mosquito_habitat_mapper,2,2025-12-01,2026-11-30
+GBR,United Kingdom,mosquito_habitat_mapper,6,2025-12-01,2026-11-30
+ESP,Spain,mosquito_habitat_mapper,1,2025-12-01,2026-11-30
+BRA,Brazil,mosquito_habitat_mapper,233,2025-12-01,2026-11-30
+IND,India,mosquito_habitat_mapper,9,2025-12-01,2026-11-30
+TWN,Taiwan,mosquito_habitat_mapper,2,2025-12-01,2026-11-30
+THA,Thailand,mosquito_habitat_mapper,577,2025-12-01,2026-11-30
+ARG,Argentina,mosquito_habitat_mapper,53,2025-12-01,2026-11-30
+NPL,Nepal,mosquito_habitat_mapper,1,2025-12-01,2026-11-30
+LBN,Lebanon,mosquito_habitat_mapper,3,2025-12-01,2026-11-30
+TUR,TUR,mosquito_habitat_mapper,1,2025-12-01,2026-11-30
+BMU,Bermuda,mosquito_habitat_mapper,6,2025-12-01,2026-11-30
+CZE,Czech Republic,mosquito_habitat_mapper,6,2025-12-01,2026-11-30
+ISR,Israel,mosquito_habitat_mapper,1,2025-12-01,2026-11-30
+MKD,North Macedonia,mosquito_habitat_mapper,1,2025-12-01,2026-11-30
+EGY,Egypt,mosquito_habitat_mapper,1,2025-12-01,2026-11-30
+BEN,Benin,mosquito_habitat_mapper,1,2025-12-01,2026-11-30
+LTU,Lithuania,mosquito_habitat_mapper,1,2025-12-01,2026-11-30
+LKA,Sri Lanka,mosquito_habitat_mapper,7,2025-12-01,2026-11-30
+BGD,Bangladesh,mosquito_habitat_mapper,1,2025-12-01,2026-11-30
+COL,Colombia,mosquito_habitat_mapper,1,2025-12-01,2026-11-30
+AUS,Australia,mosquito_habitat_mapper,3,2025-12-01,2026-11-30
+SAU,Saudi Arabia,nitrates,2446,2025-12-01,2026-11-30
+HRV,Croatia,nitrates,856,2025-12-01,2026-11-30
+LTU,Lithuania,nitrates,381,2025-12-01,2026-11-30
+USA,United States,nitrates,211,2025-12-01,2026-11-30
+MKD,North Macedonia,nitrates,53,2025-12-01,2026-11-30
+ARG,Argentina,nitrates,14,2025-12-01,2026-11-30
+DEU,Germany,nitrates,54,2025-12-01,2026-11-30
+UKR,Ukraine,nitrates,11,2025-12-01,2026-11-30
+COL,Colombia,nitrates,5,2025-12-01,2026-11-30
+JPN,Japan,nitrates,27,2025-12-01,2026-11-30
+LKA,Sri Lanka,nitrates,3,2025-12-01,2026-11-30
+NPL,Nepal,nitrates,1,2025-12-01,2026-11-30
+THA,Thailand,nitrates,137,2025-12-01,2026-11-30
+EST,Estonia,nitrates,5,2025-12-01,2026-11-30
+NLD,Netherlands,nitrates,21,2025-12-01,2026-11-30
+IRL,Ireland,nitrates,6,2025-12-01,2026-11-30
+OMN,Oman,nitrates,1,2025-12-01,2026-11-30
+BHS,Bahamas,nitrates,1,2025-12-01,2026-11-30
+SVN,Slovenia,nitrates,5,2025-12-01,2026-11-30
+NZL,New Zealand,nitrates,1,2025-12-01,2026-11-30
+BRA,Brazil,nitrates,8,2025-12-01,2026-11-30
+BLZ,Belize,nitrates,1,2025-12-01,2026-11-30
+SAU,Saudi Arabia,phenological_gardens,23,2025-12-01,2026-11-30
+HRV,Croatia,phenological_gardens,29,2025-12-01,2026-11-30
+UKR,Ukraine,phenological_gardens,1,2025-12-01,2026-11-30
+USA,United States,precipitation_monthlies,485,2025-12-01,2026-11-30
+SAU,Saudi Arabia,precipitation_monthlies,14,2025-12-01,2026-11-30
+ITA,Italy,precipitation_monthlies,12,2025-12-01,2026-11-30
+CHL,Chile,precipitation_monthlies,13,2025-12-01,2026-11-30
+NZL,New Zealand,precipitation_monthlies,12,2025-12-01,2026-11-30
+HRV,Croatia,precipitation_monthlies,110,2025-12-01,2026-11-30
+DEU,Germany,precipitation_monthlies,18,2025-12-01,2026-11-30
+EST,Estonia,precipitation_monthlies,21,2025-12-01,2026-11-30
+SVN,Slovenia,precipitation_monthlies,26,2025-12-01,2026-11-30
+FIN,Finland,precipitation_monthlies,7,2025-12-01,2026-11-30
+TWN,Taiwan,precipitation_monthlies,15,2025-12-01,2026-11-30
+ESP,Spain,precipitation_monthlies,15,2025-12-01,2026-11-30
+MKD,North Macedonia,precipitation_monthlies,11,2025-12-01,2026-11-30
+IRL,Ireland,precipitation_monthlies,8,2025-12-01,2026-11-30
+DOM,Dominican Republic,precipitation_monthlies,6,2025-12-01,2026-11-30
+FRA,France,precipitation_monthlies,4,2025-12-01,2026-11-30
+MEX,Mexico,precipitation_monthlies,8,2025-12-01,2026-11-30
+CZE,Czech Republic,precipitation_monthlies,1,2025-12-01,2026-11-30
+PER,Peru,precipitation_monthlies,12,2025-12-01,2026-11-30
+GRC,Greece,precipitation_monthlies,5,2025-12-01,2026-11-30
+ESP,Spain,precipitations,1574,2025-12-01,2026-11-30
+FIN,Finland,precipitations,390,2025-12-01,2026-11-30
+HRV,Croatia,precipitations,8189,2025-12-01,2026-11-30
+MEX,Mexico,precipitations,383,2025-12-01,2026-11-30
+USA,United States,precipitations,32101,2025-12-01,2026-11-30
+TWN,Taiwan,precipitations,1443,2025-12-01,2026-11-30
+URY,Uruguay,precipitations,242,2025-12-01,2026-11-30
+IRL,Ireland,precipitations,1459,2025-12-01,2026-11-30
+SVN,Slovenia,precipitations,2240,2025-12-01,2026-11-30
+FRA,France,precipitations,193,2025-12-01,2026-11-30
+EST,Estonia,precipitations,851,2025-12-01,2026-11-30
+ITA,Italy,precipitations,885,2025-12-01,2026-11-30
+PER,Peru,precipitations,582,2025-12-01,2026-11-30
+DOM,Dominican Republic,precipitations,350,2025-12-01,2026-11-30
+COL,Colombia,precipitations,145,2025-12-01,2026-11-30
+CYP,Cyprus,precipitations,119,2025-12-01,2026-11-30
+DEU,Germany,precipitations,1035,2025-12-01,2026-11-30
+LTU,Lithuania,precipitations,1006,2025-12-01,2026-11-30
+POL,Poland,precipitations,49,2025-12-01,2026-11-30
+SAU,Saudi Arabia,precipitations,1821,2025-12-01,2026-11-30
+OMN,Oman,precipitations,591,2025-12-01,2026-11-30
+CHE,Switzerland,precipitations,254,2025-12-01,2026-11-30
+UKR,Ukraine,precipitations,760,2025-12-01,2026-11-30
+NZL,New Zealand,precipitations,367,2025-12-01,2026-11-30
+CHL,Chile,precipitations,518,2025-12-01,2026-11-30
+MKD,North Macedonia,precipitations,554,2025-12-01,2026-11-30
+GRC,Greece,precipitations,171,2025-12-01,2026-11-30
+BTN,Bhutan,precipitations,59,2025-12-01,2026-11-30
+AUS,Australia,precipitations,140,2025-12-01,2026-11-30
+JPN,Japan,precipitations,40,2025-12-01,2026-11-30
+MLT,Malta,precipitations,288,2025-12-01,2026-11-30
+ISR,Israel,precipitations,13,2025-12-01,2026-11-30
+CZE,Czech Republic,precipitations,109,2025-12-01,2026-11-30
+ARG,Argentina,precipitations,103,2025-12-01,2026-11-30
+SEN,Senegal,precipitations,41,2025-12-01,2026-11-30
+THA,Thailand,precipitations,64,2025-12-01,2026-11-30
+GHA,Ghana,precipitations,1,2025-12-01,2026-11-30
+NGA,Nigeria,precipitations,8,2025-12-01,2026-11-30
+MDG,Madagascar,precipitations,139,2025-12-01,2026-11-30
+JOR,Jordan,precipitations,56,2025-12-01,2026-11-30
+GTM,Guatemala,precipitations,42,2025-12-01,2026-11-30
+CAN,Canada,precipitations,1,2025-12-01,2026-11-30
+RUS,Russia,precipitations,1,2025-12-01,2026-11-30
+LIE,Liechtenstein,precipitations,1,2025-12-01,2026-11-30
+UNKNOWN,Unknown country,precipitations,1,2025-12-01,2026-11-30
+PHL,Philippines,precipitations,1,2025-12-01,2026-11-30
+LKA,Sri Lanka,precipitations,2,2025-12-01,2026-11-30
+BRA,Brazil,precipitations,1,2025-12-01,2026-11-30
+SAU,Saudi Arabia,salinities,2211,2025-12-01,2026-11-30
+HRV,Croatia,salinities,245,2025-12-01,2026-11-30
+USA,United States,salinities,343,2025-12-01,2026-11-30
+BRA,Brazil,salinities,10,2025-12-01,2026-11-30
+OMN,Oman,salinities,438,2025-12-01,2026-11-30
+COL,Colombia,salinities,6,2025-12-01,2026-11-30
+LKA,Sri Lanka,salinities,3,2025-12-01,2026-11-30
+NPL,Nepal,salinities,1,2025-12-01,2026-11-30
+THA,Thailand,salinities,88,2025-12-01,2026-11-30
+BHS,Bahamas,salinities,1,2025-12-01,2026-11-30
+LTU,Lithuania,salinities,1,2025-12-01,2026-11-30
+UKR,Ukraine,salinities,3,2025-12-01,2026-11-30
+JPN,Japan,salinities,2,2025-12-01,2026-11-30
+HRV,Croatia,sky_condition_noons,5974,2025-12-01,2026-11-30
+SAU,Saudi Arabia,sky_condition_noons,4209,2025-12-01,2026-11-30
+EST,Estonia,sky_condition_noons,862,2025-12-01,2026-11-30
+USA,United States,sky_condition_noons,17594,2025-12-01,2026-11-30
+LTU,Lithuania,sky_condition_noons,1020,2025-12-01,2026-11-30
+MDG,Madagascar,sky_condition_noons,433,2025-12-01,2026-11-30
+FRA,France,sky_condition_noons,20,2025-12-01,2026-11-30
+NZL,New Zealand,sky_condition_noons,454,2025-12-01,2026-11-30
+AUS,Australia,sky_condition_noons,662,2025-12-01,2026-11-30
+ISR,Israel,sky_condition_noons,104,2025-12-01,2026-11-30
+ESP,Spain,sky_condition_noons,689,2025-12-01,2026-11-30
+FIN,Finland,sky_condition_noons,347,2025-12-01,2026-11-30
+CAN,Canada,sky_condition_noons,422,2025-12-01,2026-11-30
+OMN,Oman,sky_condition_noons,1107,2025-12-01,2026-11-30
+UKR,Ukraine,sky_condition_noons,714,2025-12-01,2026-11-30
+GBR,United Kingdom,sky_condition_noons,1023,2025-12-01,2026-11-30
+IND,India,sky_condition_noons,747,2025-12-01,2026-11-30
+MKD,North Macedonia,sky_condition_noons,570,2025-12-01,2026-11-30
+DEU,Germany,sky_condition_noons,949,2025-12-01,2026-11-30
+MEX,Mexico,sky_condition_noons,433,2025-12-01,2026-11-30
+JPN,Japan,sky_condition_noons,237,2025-12-01,2026-11-30
+TWN,Taiwan,sky_condition_noons,1069,2025-12-01,2026-11-30
+COL,Colombia,sky_condition_noons,192,2025-12-01,2026-11-30
+ITA,Italy,sky_condition_noons,451,2025-12-01,2026-11-30
+PAN,Panama,sky_condition_noons,46,2025-12-01,2026-11-30
+POL,Poland,sky_condition_noons,128,2025-12-01,2026-11-30
+CHL,Chile,sky_condition_noons,137,2025-12-01,2026-11-30
+BEL,Belgium,sky_condition_noons,344,2025-12-01,2026-11-30
+CZE,Czech Republic,sky_condition_noons,138,2025-12-01,2026-11-30
+PER,Peru,sky_condition_noons,398,2025-12-01,2026-11-30
+ARG,Argentina,sky_condition_noons,74,2025-12-01,2026-11-30
+KOR,Republic of Korea,sky_condition_noons,27,2025-12-01,2026-11-30
+BRA,Brazil,sky_condition_noons,393,2025-12-01,2026-11-30
+CHE,Switzerland,sky_condition_noons,282,2025-12-01,2026-11-30
+KWT,Kuwait,sky_condition_noons,199,2025-12-01,2026-11-30
+MUS,Mauritius,sky_condition_noons,43,2025-12-01,2026-11-30
+THA,Thailand,sky_condition_noons,381,2025-12-01,2026-11-30
+GRC,Greece,sky_condition_noons,110,2025-12-01,2026-11-30
+NOR,Norway,sky_condition_noons,57,2025-12-01,2026-11-30
+CRI,Costa Rica,sky_condition_noons,4,2025-12-01,2026-11-30
+ZAF,South Africa,sky_condition_noons,188,2025-12-01,2026-11-30
+NLD,Netherlands,sky_condition_noons,85,2025-12-01,2026-11-30
+GHA,Ghana,sky_condition_noons,8,2025-12-01,2026-11-30
+SVN,Slovenia,sky_condition_noons,147,2025-12-01,2026-11-30
+NPL,Nepal,sky_condition_noons,35,2025-12-01,2026-11-30
+QAT,Qatar,sky_condition_noons,29,2025-12-01,2026-11-30
+JOR,Jordan,sky_condition_noons,110,2025-12-01,2026-11-30
+CYP,Cyprus,sky_condition_noons,259,2025-12-01,2026-11-30
+EGY,Egypt,sky_condition_noons,4,2025-12-01,2026-11-30
+DOM,Dominican Republic,sky_condition_noons,10,2025-12-01,2026-11-30
+PHL,Philippines,sky_condition_noons,37,2025-12-01,2026-11-30
+BGD,Bangladesh,sky_condition_noons,11,2025-12-01,2026-11-30
+MNG,Mongolia,sky_condition_noons,6,2025-12-01,2026-11-30
+BTN,Bhutan,sky_condition_noons,64,2025-12-01,2026-11-30
+NGA,Nigeria,sky_condition_noons,119,2025-12-01,2026-11-30
+KEN,Kenya,sky_condition_noons,12,2025-12-01,2026-11-30
+SEN,Senegal,sky_condition_noons,41,2025-12-01,2026-11-30
+ECU,Ecuador,sky_condition_noons,29,2025-12-01,2026-11-30
+RUS,Russia,sky_condition_noons,17,2025-12-01,2026-11-30
+LKA,Sri Lanka,sky_condition_noons,13,2025-12-01,2026-11-30
+URY,Uruguay,sky_condition_noons,18,2025-12-01,2026-11-30
+MLT,Malta,sky_condition_noons,78,2025-12-01,2026-11-30
+BEN,Benin,sky_condition_noons,40,2025-12-01,2026-11-30
+AUT,Austria,sky_condition_noons,6,2025-12-01,2026-11-30
+PRT,Portugal,sky_condition_noons,12,2025-12-01,2026-11-30
+SRB,Serbia,sky_condition_noons,60,2025-12-01,2026-11-30
+SLV,El Salvador,sky_condition_noons,7,2025-12-01,2026-11-30
+ISL,Iceland,sky_condition_noons,2,2025-12-01,2026-11-30
+IRL,Ireland,sky_condition_noons,31,2025-12-01,2026-11-30
+BGR,Bulgaria,sky_condition_noons,6,2025-12-01,2026-11-30
+PAK,Pakistan,sky_condition_noons,1,2025-12-01,2026-11-30
+TUR,TUR,sky_condition_noons,9,2025-12-01,2026-11-30
+ARM,Armenia,sky_condition_noons,2,2025-12-01,2026-11-30
+GTM,Guatemala,sky_condition_noons,158,2025-12-01,2026-11-30
+ROU,Romania,sky_condition_noons,19,2025-12-01,2026-11-30
+BHS,Bahamas,sky_condition_noons,1,2025-12-01,2026-11-30
+UGA,Uganda,sky_condition_noons,34,2025-12-01,2026-11-30
+SWE,Sweden,sky_condition_noons,9,2025-12-01,2026-11-30
+GEO,Georgia,sky_condition_noons,20,2025-12-01,2026-11-30
+VNM,Vietnam,sky_condition_noons,21,2025-12-01,2026-11-30
+KAZ,Kazakhstan,sky_condition_noons,9,2025-12-01,2026-11-30
+TZA,Tanzania,sky_condition_noons,10,2025-12-01,2026-11-30
+LBN,Lebanon,sky_condition_noons,3,2025-12-01,2026-11-30
+HUN,Hungary,sky_condition_noons,1,2025-12-01,2026-11-30
+BOL,Bolivia,sky_condition_noons,4,2025-12-01,2026-11-30
+SVK,Slovak Republic,sky_condition_noons,2,2025-12-01,2026-11-30
+ARE,United Arab Emirates,sky_condition_noons,7,2025-12-01,2026-11-30
+DNK,Denmark,sky_condition_noons,1,2025-12-01,2026-11-30
+UNKNOWN,Unknown country,sky_condition_noons,2,2025-12-01,2026-11-30
+EST,Estonia,sky_conditions,967,2025-12-01,2026-11-30
+FIN,Finland,sky_conditions,455,2025-12-01,2026-11-30
+HRV,Croatia,sky_conditions,7267,2025-12-01,2026-11-30
+LTU,Lithuania,sky_conditions,2767,2025-12-01,2026-11-30
+MEX,Mexico,sky_conditions,800,2025-12-01,2026-11-30
+POL,Poland,sky_conditions,313,2025-12-01,2026-11-30
+UKR,Ukraine,sky_conditions,1320,2025-12-01,2026-11-30
+USA,United States,sky_conditions,61546,2025-12-01,2026-11-30
+SAU,Saudi Arabia,sky_conditions,7761,2025-12-01,2026-11-30
+OMN,Oman,sky_conditions,2806,2025-12-01,2026-11-30
+TWN,Taiwan,sky_conditions,2791,2025-12-01,2026-11-30
+ESP,Spain,sky_conditions,1396,2025-12-01,2026-11-30
+BRA,Brazil,sky_conditions,5194,2025-12-01,2026-11-30
+GBR,United Kingdom,sky_conditions,2188,2025-12-01,2026-11-30
+MLT,Malta,sky_conditions,156,2025-12-01,2026-11-30
+IND,India,sky_conditions,4332,2025-12-01,2026-11-30
+MKD,North Macedonia,sky_conditions,965,2025-12-01,2026-11-30
+PER,Peru,sky_conditions,466,2025-12-01,2026-11-30
+AUS,Australia,sky_conditions,1698,2025-12-01,2026-11-30
+BEL,Belgium,sky_conditions,498,2025-12-01,2026-11-30
+CHE,Switzerland,sky_conditions,822,2025-12-01,2026-11-30
+CAN,Canada,sky_conditions,978,2025-12-01,2026-11-30
+ARG,Argentina,sky_conditions,390,2025-12-01,2026-11-30
+THA,Thailand,sky_conditions,3105,2025-12-01,2026-11-30
+CZE,Czech Republic,sky_conditions,232,2025-12-01,2026-11-30
+ITA,Italy,sky_conditions,1747,2025-12-01,2026-11-30
+QAT,Qatar,sky_conditions,140,2025-12-01,2026-11-30
+GHA,Ghana,sky_conditions,37,2025-12-01,2026-11-30
+PAK,Pakistan,sky_conditions,36,2025-12-01,2026-11-30
+NOR,Norway,sky_conditions,352,2025-12-01,2026-11-30
+CYP,Cyprus,sky_conditions,608,2025-12-01,2026-11-30
+DEU,Germany,sky_conditions,2009,2025-12-01,2026-11-30
+ZAF,South Africa,sky_conditions,550,2025-12-01,2026-11-30
+LKA,Sri Lanka,sky_conditions,100,2025-12-01,2026-11-30
+KWT,Kuwait,sky_conditions,887,2025-12-01,2026-11-30
+SRB,Serbia,sky_conditions,96,2025-12-01,2026-11-30
+URY,Uruguay,sky_conditions,80,2025-12-01,2026-11-30
+JPN,Japan,sky_conditions,427,2025-12-01,2026-11-30
+NZL,New Zealand,sky_conditions,1041,2025-12-01,2026-11-30
+MDG,Madagascar,sky_conditions,495,2025-12-01,2026-11-30
+CHL,Chile,sky_conditions,542,2025-12-01,2026-11-30
+PAN,Panama,sky_conditions,575,2025-12-01,2026-11-30
+GRC,Greece,sky_conditions,163,2025-12-01,2026-11-30
+SVN,Slovenia,sky_conditions,742,2025-12-01,2026-11-30
+PHL,Philippines,sky_conditions,318,2025-12-01,2026-11-30
+ISR,Israel,sky_conditions,1094,2025-12-01,2026-11-30
+IRL,Ireland,sky_conditions,85,2025-12-01,2026-11-30
+FRA,France,sky_conditions,150,2025-12-01,2026-11-30
+AUT,Austria,sky_conditions,27,2025-12-01,2026-11-30
+NGA,Nigeria,sky_conditions,285,2025-12-01,2026-11-30
+TUR,TUR,sky_conditions,62,2025-12-01,2026-11-30
+COL,Colombia,sky_conditions,444,2025-12-01,2026-11-30
+MNG,Mongolia,sky_conditions,68,2025-12-01,2026-11-30
+TGO,Togo,sky_conditions,2,2025-12-01,2026-11-30
+BEN,Benin,sky_conditions,65,2025-12-01,2026-11-30
+SWE,Sweden,sky_conditions,30,2025-12-01,2026-11-30
+KEN,Kenya,sky_conditions,136,2025-12-01,2026-11-30
+PRY,Paraguay,sky_conditions,4,2025-12-01,2026-11-30
+ECU,Ecuador,sky_conditions,196,2025-12-01,2026-11-30
+ARM,Armenia,sky_conditions,15,2025-12-01,2026-11-30
+GEO,Georgia,sky_conditions,34,2025-12-01,2026-11-30
+BHR,Bahrain,sky_conditions,3,2025-12-01,2026-11-30
+BTN,Bhutan,sky_conditions,186,2025-12-01,2026-11-30
+LBN,Lebanon,sky_conditions,6,2025-12-01,2026-11-30
+NPL,Nepal,sky_conditions,61,2025-12-01,2026-11-30
+SLV,El Salvador,sky_conditions,48,2025-12-01,2026-11-30
+KOR,Republic of Korea,sky_conditions,190,2025-12-01,2026-11-30
+DNK,Denmark,sky_conditions,11,2025-12-01,2026-11-30
+NLD,Netherlands,sky_conditions,147,2025-12-01,2026-11-30
+BGR,Bulgaria,sky_conditions,8,2025-12-01,2026-11-30
+SEN,Senegal,sky_conditions,48,2025-12-01,2026-11-30
+RUS,Russia,sky_conditions,53,2025-12-01,2026-11-30
+MUS,Mauritius,sky_conditions,58,2025-12-01,2026-11-30
+ROU,Romania,sky_conditions,29,2025-12-01,2026-11-30
+UGA,Uganda,sky_conditions,133,2025-12-01,2026-11-30
+BGD,Bangladesh,sky_conditions,63,2025-12-01,2026-11-30
+PRT,Portugal,sky_conditions,32,2025-12-01,2026-11-30
+ARE,United Arab Emirates,sky_conditions,79,2025-12-01,2026-11-30
+SUR,Suriname,sky_conditions,1,2025-12-01,2026-11-30
+ISL,Iceland,sky_conditions,3,2025-12-01,2026-11-30
+BHS,Bahamas,sky_conditions,8,2025-12-01,2026-11-30
+HUN,Hungary,sky_conditions,10,2025-12-01,2026-11-30
+JOR,Jordan,sky_conditions,180,2025-12-01,2026-11-30
+MAR,Morocco,sky_conditions,2,2025-12-01,2026-11-30
+BOL,Bolivia,sky_conditions,55,2025-12-01,2026-11-30
+GTM,Guatemala,sky_conditions,1667,2025-12-01,2026-11-30
+CRI,Costa Rica,sky_conditions,27,2025-12-01,2026-11-30
+BLZ,Belize,sky_conditions,4,2025-12-01,2026-11-30
+EGY,Egypt,sky_conditions,93,2025-12-01,2026-11-30
+KAZ,Kazakhstan,sky_conditions,25,2025-12-01,2026-11-30
+DOM,Dominican Republic,sky_conditions,20,2025-12-01,2026-11-30
+SVK,Slovak Republic,sky_conditions,20,2025-12-01,2026-11-30
+MNE,Montenegro,sky_conditions,1,2025-12-01,2026-11-30
+KGZ,Kyrgyz Republic,sky_conditions,5,2025-12-01,2026-11-30
+UNKNOWN,Unknown country,sky_conditions,3,2025-12-01,2026-11-30
+VNM,Vietnam,sky_conditions,84,2025-12-01,2026-11-30
+TZA,Tanzania,sky_conditions,33,2025-12-01,2026-11-30
+BMU,Bermuda,sky_conditions,1,2025-12-01,2026-11-30
+TTO,Trinidad and Tobago,sky_conditions,2,2025-12-01,2026-11-30
+TUN,Tunisia,sky_conditions,1,2025-12-01,2026-11-30
+LTU,Lithuania,snowpacks,191,2025-12-01,2026-11-30
+SAU,Saudi Arabia,snowpacks,782,2025-12-01,2026-11-30
+USA,United States,snowpacks,1135,2025-12-01,2026-11-30
+MEX,Mexico,snowpacks,32,2025-12-01,2026-11-30
+HRV,Croatia,snowpacks,2074,2025-12-01,2026-11-30
+MLT,Malta,snowpacks,288,2025-12-01,2026-11-30
+MKD,North Macedonia,snowpacks,171,2025-12-01,2026-11-30
+AUS,Australia,snowpacks,140,2025-12-01,2026-11-30
+MDG,Madagascar,snowpacks,139,2025-12-01,2026-11-30
+CHE,Switzerland,snowpacks,254,2025-12-01,2026-11-30
+TWN,Taiwan,snowpacks,74,2025-12-01,2026-11-30
+EST,Estonia,snowpacks,704,2025-12-01,2026-11-30
+COL,Colombia,snowpacks,97,2025-12-01,2026-11-30
+URY,Uruguay,snowpacks,242,2025-12-01,2026-11-30
+CZE,Czech Republic,snowpacks,75,2025-12-01,2026-11-30
+SVN,Slovenia,snowpacks,75,2025-12-01,2026-11-30
+JPN,Japan,snowpacks,35,2025-12-01,2026-11-30
+BTN,Bhutan,snowpacks,59,2025-12-01,2026-11-30
+OMN,Oman,snowpacks,201,2025-12-01,2026-11-30
+DEU,Germany,snowpacks,332,2025-12-01,2026-11-30
+ESP,Spain,snowpacks,42,2025-12-01,2026-11-30
+PHL,Philippines,snowpacks,1,2025-12-01,2026-11-30
+JOR,Jordan,snowpacks,56,2025-12-01,2026-11-30
+ISR,Israel,snowpacks,13,2025-12-01,2026-11-30
+CYP,Cyprus,snowpacks,83,2025-12-01,2026-11-30
+GTM,Guatemala,snowpacks,42,2025-12-01,2026-11-30
+LKA,Sri Lanka,snowpacks,2,2025-12-01,2026-11-30
+BRA,Brazil,snowpacks,1,2025-12-01,2026-11-30
+SEN,Senegal,snowpacks,29,2025-12-01,2026-11-30
+PER,Peru,snowpacks,3,2025-12-01,2026-11-30
+THA,Thailand,snowpacks,64,2025-12-01,2026-11-30
+CAN,Canada,snowpacks,1,2025-12-01,2026-11-30
+RUS,Russia,snowpacks,1,2025-12-01,2026-11-30
+ARG,Argentina,snowpacks,56,2025-12-01,2026-11-30
+NGA,Nigeria,snowpacks,8,2025-12-01,2026-11-30
+UKR,Ukraine,snowpacks,149,2025-12-01,2026-11-30
+GRC,Greece,snowpacks,171,2025-12-01,2026-11-30
+ITA,Italy,snowpacks,3,2025-12-01,2026-11-30
+IRL,Ireland,snowpacks,715,2025-12-01,2026-11-30
+FIN,Finland,snowpacks,35,2025-12-01,2026-11-30
+NZL,New Zealand,snowpacks,2,2025-12-01,2026-11-30
+GHA,Ghana,snowpacks,1,2025-12-01,2026-11-30
+SAU,Saudi Arabia,soil_densities,28,2025-12-01,2026-11-30
+ESP,Spain,soil_densities,3,2025-12-01,2026-11-30
+THA,Thailand,soil_densities,12,2025-12-01,2026-11-30
+MNE,Montenegro,soil_densities,1,2025-12-01,2026-11-30
+OMN,Oman,soil_densities,1,2025-12-01,2026-11-30
+THA,Thailand,soil_fertilities,70,2025-12-01,2026-11-30
+USA,United States,soil_fertilities,13,2025-12-01,2026-11-30
+SAU,Saudi Arabia,soil_fertilities,7,2025-12-01,2026-11-30
+HRV,Croatia,soil_fertilities,30,2025-12-01,2026-11-30
+OMN,Oman,soil_fertilities,1,2025-12-01,2026-11-30
+SAU,Saudi Arabia,soil_infiltrations,1019,2025-12-01,2026-11-30
+HRV,Croatia,soil_infiltrations,16,2025-12-01,2026-11-30
+IND,India,soil_layer_descriptions,2,2025-12-01,2026-11-30
+CAN,Canada,soil_layer_descriptions,1,2025-12-01,2026-11-30
+THA,Thailand,soil_layer_descriptions,171,2025-12-01,2026-11-30
+USA,United States,soil_layer_descriptions,24,2025-12-01,2026-11-30
+BRA,Brazil,soil_layer_descriptions,11,2025-12-01,2026-11-30
+LKA,Sri Lanka,soil_layer_descriptions,6,2025-12-01,2026-11-30
+KEN,Kenya,soil_layer_descriptions,1,2025-12-01,2026-11-30
+SAU,Saudi Arabia,soil_layer_descriptions,31,2025-12-01,2026-11-30
+GTM,Guatemala,soil_layer_descriptions,5,2025-12-01,2026-11-30
+HRV,Croatia,soil_layer_descriptions,33,2025-12-01,2026-11-30
+NGA,Nigeria,soil_layer_descriptions,1,2025-12-01,2026-11-30
+SEN,Senegal,soil_layer_descriptions,3,2025-12-01,2026-11-30
+MNG,Mongolia,soil_layer_descriptions,1,2025-12-01,2026-11-30
+BHS,Bahamas,soil_layer_descriptions,2,2025-12-01,2026-11-30
+ESP,Spain,soil_layer_descriptions,4,2025-12-01,2026-11-30
+OMN,Oman,soil_layer_descriptions,10,2025-12-01,2026-11-30
+MNE,Montenegro,soil_layer_descriptions,1,2025-12-01,2026-11-30
+SAU,Saudi Arabia,soil_moisture_for_smap,647,2025-12-01,2026-11-30
+HRV,Croatia,soil_moisture_for_smap,80,2025-12-01,2026-11-30
+GTM,Guatemala,soil_moisture_for_smap,1,2025-12-01,2026-11-30
+USA,United States,soil_moisture_for_smap,1,2025-12-01,2026-11-30
+BRA,Brazil,soil_moisture_for_smap,1,2025-12-01,2026-11-30
+THA,Thailand,soil_moisture_for_smap,5,2025-12-01,2026-11-30
+OMN,Oman,soil_moisture_for_smap,23,2025-12-01,2026-11-30
+SAU,Saudi Arabia,soil_moisture_via_gravimetrics,1221,2025-12-01,2026-11-30
+THA,Thailand,soil_moisture_via_gravimetrics,69,2025-12-01,2026-11-30
+MKD,North Macedonia,soil_moisture_via_gravimetrics,8,2025-12-01,2026-11-30
+USA,United States,soil_moisture_via_gravimetrics,3,2025-12-01,2026-11-30
+HRV,Croatia,soil_moisture_via_gravimetrics,196,2025-12-01,2026-11-30
+GTM,Guatemala,soil_moisture_via_gravimetrics,1,2025-12-01,2026-11-30
+BHS,Bahamas,soil_moisture_via_gravimetrics,1,2025-12-01,2026-11-30
+ESP,Spain,soil_moisture_via_gravimetrics,1,2025-12-01,2026-11-30
+NZL,New Zealand,soil_moisture_via_gravimetrics,1,2025-12-01,2026-11-30
+BRA,Brazil,soil_moisture_via_gravimetrics,1,2025-12-01,2026-11-30
+OMN,Oman,soil_moisture_via_gravimetrics,53,2025-12-01,2026-11-30
+THA,Thailand,soil_particle_size_distributions,2,2025-12-01,2026-11-30
+SAU,Saudi Arabia,soil_particle_size_distributions,6,2025-12-01,2026-11-30
+CAN,Canada,soil_phs,1,2025-12-01,2026-11-30
+THA,Thailand,soil_phs,128,2025-12-01,2026-11-30
+USA,United States,soil_phs,13,2025-12-01,2026-11-30
+BRA,Brazil,soil_phs,8,2025-12-01,2026-11-30
+SAU,Saudi Arabia,soil_phs,26,2025-12-01,2026-11-30
+GTM,Guatemala,soil_phs,2,2025-12-01,2026-11-30
+HRV,Croatia,soil_phs,28,2025-12-01,2026-11-30
+OMN,Oman,soil_phs,7,2025-12-01,2026-11-30
+MNE,Montenegro,soil_phs,1,2025-12-01,2026-11-30
+SAU,Saudi Arabia,soil_temp_dailies,13390,2025-12-01,2026-11-30
+TWN,Taiwan,soil_temp_dailies,667,2025-12-01,2026-11-30
+OMN,Oman,soil_temp_dailies,1295,2025-12-01,2026-11-30
+USA,United States,soil_temp_dailies,130,2025-12-01,2026-11-30
+BRA,Brazil,soil_temp_dailies,6,2025-12-01,2026-11-30
+SAU,Saudi Arabia,soil_temp_monthlies,394,2025-12-01,2026-11-30
+TWN,Taiwan,soil_temp_monthlies,16,2025-12-01,2026-11-30
+OMN,Oman,soil_temp_monthlies,24,2025-12-01,2026-11-30
+SAU,Saudi Arabia,soil_temp_noons,1103,2025-12-01,2026-11-30
+USA,United States,soil_temp_noons,67,2025-12-01,2026-11-30
+HRV,Croatia,soil_temp_noons,1462,2025-12-01,2026-11-30
+OMN,Oman,soil_temp_noons,584,2025-12-01,2026-11-30
+BRA,Brazil,soil_temp_noons,26,2025-12-01,2026-11-30
+CYP,Cyprus,soil_temp_noons,2,2025-12-01,2026-11-30
+TWN,Taiwan,soil_temp_noons,148,2025-12-01,2026-11-30
+MKD,North Macedonia,soil_temp_noons,6,2025-12-01,2026-11-30
+UKR,Ukraine,soil_temp_noons,118,2025-12-01,2026-11-30
+GTM,Guatemala,soil_temp_noons,2,2025-12-01,2026-11-30
+THA,Thailand,soil_temp_noons,76,2025-12-01,2026-11-30
+NGA,Nigeria,soil_temp_noons,14,2025-12-01,2026-11-30
+SVN,Slovenia,soil_temp_noons,18,2025-12-01,2026-11-30
+GRC,Greece,soil_temp_noons,14,2025-12-01,2026-11-30
+SAU,Saudi Arabia,soil_temp_sub_days,6478,2025-12-01,2026-11-30
+HRV,Croatia,soil_temp_sub_days,3338,2025-12-01,2026-11-30
+TWN,Taiwan,soil_temp_sub_days,1045,2025-12-01,2026-11-30
+MKD,North Macedonia,soil_temp_sub_days,30,2025-12-01,2026-11-30
+THA,Thailand,soil_temp_sub_days,198,2025-12-01,2026-11-30
+USA,United States,soil_temp_sub_days,242,2025-12-01,2026-11-30
+OMN,Oman,soil_temp_sub_days,1229,2025-12-01,2026-11-30
+BTN,Bhutan,soil_temp_sub_days,84,2025-12-01,2026-11-30
+BRA,Brazil,soil_temp_sub_days,422,2025-12-01,2026-11-30
+GTM,Guatemala,soil_temp_sub_days,20,2025-12-01,2026-11-30
+CYP,Cyprus,soil_temp_sub_days,2,2025-12-01,2026-11-30
+UKR,Ukraine,soil_temp_sub_days,240,2025-12-01,2026-11-30
+NGA,Nigeria,soil_temp_sub_days,40,2025-12-01,2026-11-30
+SVN,Slovenia,soil_temp_sub_days,104,2025-12-01,2026-11-30
+GRC,Greece,soil_temp_sub_days,76,2025-12-01,2026-11-30
+LTU,Lithuania,soil_temp_sub_days,28,2025-12-01,2026-11-30
+USA,United States,surface_temperature_noons,412,2025-12-01,2026-11-30
+OMN,Oman,surface_temperature_noons,792,2025-12-01,2026-11-30
+UKR,Ukraine,surface_temperature_noons,380,2025-12-01,2026-11-30
+HRV,Croatia,surface_temperature_noons,1320,2025-12-01,2026-11-30
+ESP,Spain,surface_temperature_noons,219,2025-12-01,2026-11-30
+SAU,Saudi Arabia,surface_temperature_noons,1408,2025-12-01,2026-11-30
+MKD,North Macedonia,surface_temperature_noons,454,2025-12-01,2026-11-30
+TWN,Taiwan,surface_temperature_noons,335,2025-12-01,2026-11-30
+COL,Colombia,surface_temperature_noons,37,2025-12-01,2026-11-30
+BTN,Bhutan,surface_temperature_noons,57,2025-12-01,2026-11-30
+NGA,Nigeria,surface_temperature_noons,33,2025-12-01,2026-11-30
+BRA,Brazil,surface_temperature_noons,15,2025-12-01,2026-11-30
+JPN,Japan,surface_temperature_noons,7,2025-12-01,2026-11-30
+ARG,Argentina,surface_temperature_noons,35,2025-12-01,2026-11-30
+GTM,Guatemala,surface_temperature_noons,5,2025-12-01,2026-11-30
+MUS,Mauritius,surface_temperature_noons,3,2025-12-01,2026-11-30
+ITA,Italy,surface_temperature_noons,33,2025-12-01,2026-11-30
+THA,Thailand,surface_temperature_noons,3,2025-12-01,2026-11-30
+GHA,Ghana,surface_temperature_noons,16,2025-12-01,2026-11-30
+NLD,Netherlands,surface_temperature_noons,1,2025-12-01,2026-11-30
+GRC,Greece,surface_temperature_noons,185,2025-12-01,2026-11-30
+IND,India,surface_temperature_noons,1,2025-12-01,2026-11-30
+SVN,Slovenia,surface_temperature_noons,5,2025-12-01,2026-11-30
+MLT,Malta,surface_temperature_noons,35,2025-12-01,2026-11-30
+CZE,Czech Republic,surface_temperature_noons,66,2025-12-01,2026-11-30
+GBR,United Kingdom,surface_temperature_noons,1,2025-12-01,2026-11-30
+LTU,Lithuania,surface_temperature_noons,8,2025-12-01,2026-11-30
+URY,Uruguay,surface_temperature_noons,4,2025-12-01,2026-11-30
+TWN,Taiwan,surface_temperatures,475,2025-12-01,2026-11-30
+OMN,Oman,surface_temperatures,1917,2025-12-01,2026-11-30
+UKR,Ukraine,surface_temperatures,435,2025-12-01,2026-11-30
+HRV,Croatia,surface_temperatures,1617,2025-12-01,2026-11-30
+SAU,Saudi Arabia,surface_temperatures,1796,2025-12-01,2026-11-30
+USA,United States,surface_temperatures,1096,2025-12-01,2026-11-30
+MKD,North Macedonia,surface_temperatures,609,2025-12-01,2026-11-30
+BRA,Brazil,surface_temperatures,149,2025-12-01,2026-11-30
+ESP,Spain,surface_temperatures,250,2025-12-01,2026-11-30
+BTN,Bhutan,surface_temperatures,91,2025-12-01,2026-11-30
+COL,Colombia,surface_temperatures,61,2025-12-01,2026-11-30
+NGA,Nigeria,surface_temperatures,87,2025-12-01,2026-11-30
+CYP,Cyprus,surface_temperatures,1,2025-12-01,2026-11-30
+ITA,Italy,surface_temperatures,88,2025-12-01,2026-11-30
+JPN,Japan,surface_temperatures,12,2025-12-01,2026-11-30
+IRL,Ireland,surface_temperatures,25,2025-12-01,2026-11-30
+LTU,Lithuania,surface_temperatures,143,2025-12-01,2026-11-30
+GTM,Guatemala,surface_temperatures,30,2025-12-01,2026-11-30
+MEX,Mexico,surface_temperatures,1,2025-12-01,2026-11-30
+ARG,Argentina,surface_temperatures,45,2025-12-01,2026-11-30
+URY,Uruguay,surface_temperatures,6,2025-12-01,2026-11-30
+CAN,Canada,surface_temperatures,1,2025-12-01,2026-11-30
+CHL,Chile,surface_temperatures,1,2025-12-01,2026-11-30
+MUS,Mauritius,surface_temperatures,30,2025-12-01,2026-11-30
+THA,Thailand,surface_temperatures,14,2025-12-01,2026-11-30
+GHA,Ghana,surface_temperatures,16,2025-12-01,2026-11-30
+NLD,Netherlands,surface_temperatures,1,2025-12-01,2026-11-30
+KEN,Kenya,surface_temperatures,7,2025-12-01,2026-11-30
+GRC,Greece,surface_temperatures,191,2025-12-01,2026-11-30
+IND,India,surface_temperatures,1,2025-12-01,2026-11-30
+SVN,Slovenia,surface_temperatures,11,2025-12-01,2026-11-30
+MLT,Malta,surface_temperatures,43,2025-12-01,2026-11-30
+CZE,Czech Republic,surface_temperatures,136,2025-12-01,2026-11-30
+GBR,United Kingdom,surface_temperatures,4,2025-12-01,2026-11-30
+NZL,New Zealand,surface_temperatures,1,2025-12-01,2026-11-30
+OMN,Oman,transparencies,513,2025-12-01,2026-11-30
+HRV,Croatia,transparencies,629,2025-12-01,2026-11-30
+SAU,Saudi Arabia,transparencies,2367,2025-12-01,2026-11-30
+CZE,Czech Republic,transparencies,15,2025-12-01,2026-11-30
+USA,United States,transparencies,272,2025-12-01,2026-11-30
+DEU,Germany,transparencies,103,2025-12-01,2026-11-30
+SVN,Slovenia,transparencies,1,2025-12-01,2026-11-30
+BRA,Brazil,transparencies,11,2025-12-01,2026-11-30
+COL,Colombia,transparencies,6,2025-12-01,2026-11-30
+ARG,Argentina,transparencies,7,2025-12-01,2026-11-30
+THA,Thailand,transparencies,184,2025-12-01,2026-11-30
+JPN,Japan,transparencies,7,2025-12-01,2026-11-30
+URY,Uruguay,transparencies,3,2025-12-01,2026-11-30
+NGA,Nigeria,transparencies,17,2025-12-01,2026-11-30
+GBR,United Kingdom,transparencies,13,2025-12-01,2026-11-30
+MKD,North Macedonia,transparencies,35,2025-12-01,2026-11-30
+NLD,Netherlands,transparencies,7,2025-12-01,2026-11-30
+EST,Estonia,transparencies,1,2025-12-01,2026-11-30
+LTU,Lithuania,transparencies,1,2025-12-01,2026-11-30
+UKR,Ukraine,transparencies,3,2025-12-01,2026-11-30
+BLZ,Belize,transparencies,2,2025-12-01,2026-11-30
+GRC,Greece,tree_heights,245,2025-12-01,2026-11-30
+USA,United States,tree_heights,3500,2025-12-01,2026-11-30
+SAU,Saudi Arabia,tree_heights,1069,2025-12-01,2026-11-30
+IND,India,tree_heights,177,2025-12-01,2026-11-30
+BRA,Brazil,tree_heights,428,2025-12-01,2026-11-30
+THA,Thailand,tree_heights,1154,2025-12-01,2026-11-30
+MEX,Mexico,tree_heights,278,2025-12-01,2026-11-30
+COL,Colombia,tree_heights,27,2025-12-01,2026-11-30
+AUS,Australia,tree_heights,406,2025-12-01,2026-11-30
+FRA,France,tree_heights,3,2025-12-01,2026-11-30
+ITA,Italy,tree_heights,212,2025-12-01,2026-11-30
+GBR,United Kingdom,tree_heights,406,2025-12-01,2026-11-30
+ARM,Armenia,tree_heights,235,2025-12-01,2026-11-30
+IRL,Ireland,tree_heights,10,2025-12-01,2026-11-30
+JPN,Japan,tree_heights,7,2025-12-01,2026-11-30
+CAN,Canada,tree_heights,35,2025-12-01,2026-11-30
+NLD,Netherlands,tree_heights,13,2025-12-01,2026-11-30
+PHL,Philippines,tree_heights,37,2025-12-01,2026-11-30
+NGA,Nigeria,tree_heights,12,2025-12-01,2026-11-30
+ESP,Spain,tree_heights,12,2025-12-01,2026-11-30
+CZE,Czech Republic,tree_heights,9,2025-12-01,2026-11-30
+GTM,Guatemala,tree_heights,76,2025-12-01,2026-11-30
+UGA,Uganda,tree_heights,67,2025-12-01,2026-11-30
+LTU,Lithuania,tree_heights,152,2025-12-01,2026-11-30
+SVN,Slovenia,tree_heights,84,2025-12-01,2026-11-30
+MLT,Malta,tree_heights,14,2025-12-01,2026-11-30
+UKR,Ukraine,tree_heights,11,2025-12-01,2026-11-30
+BEL,Belgium,tree_heights,2,2025-12-01,2026-11-30
+LKA,Sri Lanka,tree_heights,3,2025-12-01,2026-11-30
+HRV,Croatia,tree_heights,167,2025-12-01,2026-11-30
+POL,Poland,tree_heights,511,2025-12-01,2026-11-30
+DEU,Germany,tree_heights,285,2025-12-01,2026-11-30
+MDG,Madagascar,tree_heights,40,2025-12-01,2026-11-30
+PER,Peru,tree_heights,218,2025-12-01,2026-11-30
+ARG,Argentina,tree_heights,149,2025-12-01,2026-11-30
+LVA,Latvia,tree_heights,2,2025-12-01,2026-11-30
+KWT,Kuwait,tree_heights,18,2025-12-01,2026-11-30
+PAN,Panama,tree_heights,1,2025-12-01,2026-11-30
+HUN,Hungary,tree_heights,1,2025-12-01,2026-11-30
+PRT,Portugal,tree_heights,11,2025-12-01,2026-11-30
+CHE,Switzerland,tree_heights,9,2025-12-01,2026-11-30
+ECU,Ecuador,tree_heights,262,2025-12-01,2026-11-30
+TUR,TUR,tree_heights,2,2025-12-01,2026-11-30
+OMN,Oman,tree_heights,103,2025-12-01,2026-11-30
+ROU,Romania,tree_heights,3,2025-12-01,2026-11-30
+MNG,Mongolia,tree_heights,4,2025-12-01,2026-11-30
+ISR,Israel,tree_heights,12,2025-12-01,2026-11-30
+TWN,Taiwan,tree_heights,165,2025-12-01,2026-11-30
+PAK,Pakistan,tree_heights,68,2025-12-01,2026-11-30
+HND,Honduras,tree_heights,1,2025-12-01,2026-11-30
+MKD,North Macedonia,tree_heights,2,2025-12-01,2026-11-30
+BTN,Bhutan,tree_heights,17,2025-12-01,2026-11-30
+BEN,Benin,tree_heights,2,2025-12-01,2026-11-30
+URY,Uruguay,tree_heights,7,2025-12-01,2026-11-30
+MUS,Mauritius,tree_heights,1,2025-12-01,2026-11-30
+SVK,Slovak Republic,tree_heights,3,2025-12-01,2026-11-30
+EGY,Egypt,tree_heights,1,2025-12-01,2026-11-30
+DOM,Dominican Republic,tree_heights,62,2025-12-01,2026-11-30
+PRY,Paraguay,tree_heights,1,2025-12-01,2026-11-30
+KEN,Kenya,tree_heights,3,2025-12-01,2026-11-30
+NZL,New Zealand,tree_heights,2,2025-12-01,2026-11-30
+MDA,Moldova,tree_heights,1,2025-12-01,2026-11-30
+BHS,Bahamas,tree_heights,1,2025-12-01,2026-11-30
+ZAF,South Africa,tree_heights,2,2025-12-01,2026-11-30
+NOR,Norway,tree_heights,3,2025-12-01,2026-11-30
+GRC,Greece,vegatation_covers,245,2025-12-01,2026-11-30
+USA,United States,vegatation_covers,3485,2025-12-01,2026-11-30
+SAU,Saudi Arabia,vegatation_covers,1069,2025-12-01,2026-11-30
+IND,India,vegatation_covers,177,2025-12-01,2026-11-30
+THA,Thailand,vegatation_covers,1081,2025-12-01,2026-11-30
+BRA,Brazil,vegatation_covers,428,2025-12-01,2026-11-30
+MEX,Mexico,vegatation_covers,276,2025-12-01,2026-11-30
+COL,Colombia,vegatation_covers,27,2025-12-01,2026-11-30
+AUS,Australia,vegatation_covers,406,2025-12-01,2026-11-30
+FRA,France,vegatation_covers,3,2025-12-01,2026-11-30
+ITA,Italy,vegatation_covers,211,2025-12-01,2026-11-30
+GBR,United Kingdom,vegatation_covers,406,2025-12-01,2026-11-30
+ARM,Armenia,vegatation_covers,233,2025-12-01,2026-11-30
+IRL,Ireland,vegatation_covers,10,2025-12-01,2026-11-30
+JPN,Japan,vegatation_covers,7,2025-12-01,2026-11-30
+CAN,Canada,vegatation_covers,35,2025-12-01,2026-11-30
+NLD,Netherlands,vegatation_covers,13,2025-12-01,2026-11-30
+PHL,Philippines,vegatation_covers,37,2025-12-01,2026-11-30
+NGA,Nigeria,vegatation_covers,12,2025-12-01,2026-11-30
+ESP,Spain,vegatation_covers,12,2025-12-01,2026-11-30
+CZE,Czech Republic,vegatation_covers,9,2025-12-01,2026-11-30
+GTM,Guatemala,vegatation_covers,76,2025-12-01,2026-11-30
+UGA,Uganda,vegatation_covers,66,2025-12-01,2026-11-30
+LTU,Lithuania,vegatation_covers,151,2025-12-01,2026-11-30
+SVN,Slovenia,vegatation_covers,83,2025-12-01,2026-11-30
+MLT,Malta,vegatation_covers,14,2025-12-01,2026-11-30
+UKR,Ukraine,vegatation_covers,11,2025-12-01,2026-11-30
+BEL,Belgium,vegatation_covers,2,2025-12-01,2026-11-30
+LKA,Sri Lanka,vegatation_covers,3,2025-12-01,2026-11-30
+HRV,Croatia,vegatation_covers,131,2025-12-01,2026-11-30
+POL,Poland,vegatation_covers,509,2025-12-01,2026-11-30
+DEU,Germany,vegatation_covers,285,2025-12-01,2026-11-30
+MDG,Madagascar,vegatation_covers,40,2025-12-01,2026-11-30
+PER,Peru,vegatation_covers,218,2025-12-01,2026-11-30
+ARG,Argentina,vegatation_covers,149,2025-12-01,2026-11-30
+LVA,Latvia,vegatation_covers,2,2025-12-01,2026-11-30
+KWT,Kuwait,vegatation_covers,18,2025-12-01,2026-11-30
+PAN,Panama,vegatation_covers,1,2025-12-01,2026-11-30
+HUN,Hungary,vegatation_covers,1,2025-12-01,2026-11-30
+PRT,Portugal,vegatation_covers,11,2025-12-01,2026-11-30
+CHE,Switzerland,vegatation_covers,9,2025-12-01,2026-11-30
+ECU,Ecuador,vegatation_covers,262,2025-12-01,2026-11-30
+TUR,TUR,vegatation_covers,2,2025-12-01,2026-11-30
+OMN,Oman,vegatation_covers,47,2025-12-01,2026-11-30
+ROU,Romania,vegatation_covers,3,2025-12-01,2026-11-30
+MNG,Mongolia,vegatation_covers,4,2025-12-01,2026-11-30
+ISR,Israel,vegatation_covers,12,2025-12-01,2026-11-30
+TWN,Taiwan,vegatation_covers,165,2025-12-01,2026-11-30
+PAK,Pakistan,vegatation_covers,67,2025-12-01,2026-11-30
+HND,Honduras,vegatation_covers,1,2025-12-01,2026-11-30
+MKD,North Macedonia,vegatation_covers,2,2025-12-01,2026-11-30
+BTN,Bhutan,vegatation_covers,17,2025-12-01,2026-11-30
+BEN,Benin,vegatation_covers,2,2025-12-01,2026-11-30
+URY,Uruguay,vegatation_covers,7,2025-12-01,2026-11-30
+MUS,Mauritius,vegatation_covers,1,2025-12-01,2026-11-30
+SVK,Slovak Republic,vegatation_covers,3,2025-12-01,2026-11-30
+EGY,Egypt,vegatation_covers,1,2025-12-01,2026-11-30
+DOM,Dominican Republic,vegatation_covers,61,2025-12-01,2026-11-30
+PRY,Paraguay,vegatation_covers,1,2025-12-01,2026-11-30
+KEN,Kenya,vegatation_covers,3,2025-12-01,2026-11-30
+NZL,New Zealand,vegatation_covers,2,2025-12-01,2026-11-30
+MDA,Moldova,vegatation_covers,1,2025-12-01,2026-11-30
+BHS,Bahamas,vegatation_covers,1,2025-12-01,2026-11-30
+ZAF,South Africa,vegatation_covers,2,2025-12-01,2026-11-30
+NOR,Norway,vegatation_covers,3,2025-12-01,2026-11-30
+SAU,Saudi Arabia,volumetric_soil_moisture_monthlies,13,2025-12-01,2026-11-30
+OMN,Oman,volumetric_soil_moisture_monthlies,1,2025-12-01,2026-11-30
+LTU,Lithuania,water_temperatures,380,2025-12-01,2026-11-30
+HRV,Croatia,water_temperatures,837,2025-12-01,2026-11-30
+SAU,Saudi Arabia,water_temperatures,2333,2025-12-01,2026-11-30
+BTN,Bhutan,water_temperatures,69,2025-12-01,2026-11-30
+CZE,Czech Republic,water_temperatures,14,2025-12-01,2026-11-30
+MKD,North Macedonia,water_temperatures,54,2025-12-01,2026-11-30
+OMN,Oman,water_temperatures,597,2025-12-01,2026-11-30
+USA,United States,water_temperatures,586,2025-12-01,2026-11-30
+JPN,Japan,water_temperatures,124,2025-12-01,2026-11-30
+ARG,Argentina,water_temperatures,20,2025-12-01,2026-11-30
+BRA,Brazil,water_temperatures,28,2025-12-01,2026-11-30
+DEU,Germany,water_temperatures,99,2025-12-01,2026-11-30
+SVN,Slovenia,water_temperatures,7,2025-12-01,2026-11-30
+GTM,Guatemala,water_temperatures,7,2025-12-01,2026-11-30
+IND,India,water_temperatures,1,2025-12-01,2026-11-30
+UKR,Ukraine,water_temperatures,11,2025-12-01,2026-11-30
+COL,Colombia,water_temperatures,6,2025-12-01,2026-11-30
+THA,Thailand,water_temperatures,302,2025-12-01,2026-11-30
+PER,Peru,water_temperatures,2,2025-12-01,2026-11-30
+LKA,Sri Lanka,water_temperatures,3,2025-12-01,2026-11-30
+NGA,Nigeria,water_temperatures,18,2025-12-01,2026-11-30
+GBR,United Kingdom,water_temperatures,17,2025-12-01,2026-11-30
+EST,Estonia,water_temperatures,6,2025-12-01,2026-11-30
+NLD,Netherlands,water_temperatures,28,2025-12-01,2026-11-30
+IRL,Ireland,water_temperatures,6,2025-12-01,2026-11-30
+BHS,Bahamas,water_temperatures,1,2025-12-01,2026-11-30
+URY,Uruguay,water_temperatures,1,2025-12-01,2026-11-30
+NZL,New Zealand,water_temperatures,1,2025-12-01,2026-11-30
+ESP,Spain,water_temperatures,3,2025-12-01,2026-11-30
+BLZ,Belize,water_temperatures,4,2025-12-01,2026-11-30
+DOM,Dominican Republic,winds,23859,2025-12-01,2026-11-30
+ESP,Spain,winds,109769,2025-12-01,2026-11-30
+FIN,Finland,winds,34688,2025-12-01,2026-11-30
+USA,United States,winds,3742953,2025-12-01,2026-11-30
+HRV,Croatia,winds,375959,2025-12-01,2026-11-30
+TWN,Taiwan,winds,92071,2025-12-01,2026-11-30
+DEU,Germany,winds,69196,2025-12-01,2026-11-30
+CHL,Chile,winds,67252,2025-12-01,2026-11-30
+IRL,Ireland,winds,109257,2025-12-01,2026-11-30
+SVN,Slovenia,winds,158674,2025-12-01,2026-11-30
+ITA,Italy,winds,160305,2025-12-01,2026-11-30
+OMN,Oman,winds,131,2025-12-01,2026-11-30
+MLT,Malta,winds,32,2025-12-01,2026-11-30
+FRA,France,winds,20614,2025-12-01,2026-11-30
+ARG,Argentina,winds,54,2025-12-01,2026-11-30
+BTN,Bhutan,winds,43,2025-12-01,2026-11-30
+URY,Uruguay,winds,7,2025-12-01,2026-11-30
+AUS,Australia,winds,29,2025-12-01,2026-11-30
+EST,Estonia,winds,2,2025-12-01,2026-11-30
+BRA,Brazil,winds,545,2025-12-01,2026-11-30
+NGA,Nigeria,winds,28,2025-12-01,2026-11-30
+UKR,Ukraine,winds,73,2025-12-01,2026-11-30
+SAU,Saudi Arabia,winds,2,2025-12-01,2026-11-30
+NZL,New Zealand,winds,1,2025-12-01,2026-11-30
+CRI,Costa Rica,winds,1,2025-12-01,2026-11-30
+LTU,Lithuania,winds,2,2025-12-01,2026-11-30
+IND,India,winds,10,2025-12-01,2026-11-30
+BEN,Benin,winds,1,2025-12-01,2026-11-30
+CHE,Switzerland,winds,171,2025-12-01,2026-11-30
+MEX,Mexico,winds,2508,2025-12-01,2026-11-30
+ISR,Israel,winds,1,2025-12-01,2026-11-30
+AUT,Austria,winds,1,2025-12-01,2026-11-30
+GTM,Guatemala,winds,17,2025-12-01,2026-11-30
+RUS,Russia,winds,1,2025-12-01,2026-11-30
+CAN,Canada,winds,1,2025-12-01,2026-11-30
+LKA,Sri Lanka,winds,1,2025-12-01,2026-11-30
+CYP,Cyprus,winds,1,2025-12-01,2026-11-30
+PER,Peru,winds,1,2025-12-01,2026-11-30
+GBR,United Kingdom,winds,2,2025-12-01,2026-11-30

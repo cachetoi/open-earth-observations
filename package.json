@@ -1,0 +1,14 @@
+{
+  "name": "open-earth-observations",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "test": "node --test tests/*.test.js",
+    "build:offline": "node scripts/build-offline.js"
+  }
+}
