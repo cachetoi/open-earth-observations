@@ -1,3 +1,7 @@
+# Open Earth Observations · 0.5.0 preview
+
+See [release notes](RELEASE_v050.md) and [asset credits](ATTRIBUTIONS.md) for the latest changes. The older release documentation follows.
+
 # Open Earth Observations · 0.3.0 release candidate
 
 An independent public scientific data workspace. The site is not an official GLOBE or NASA service. Do not publish institutional branding or internal program evidence. The included data are public-API-derived aggregated counts; source rights and organizational permission should be reviewed before any external release.

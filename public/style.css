@@ -19,3 +19,6 @@ button,.buttonlike,input,select,textarea,.codebox,.chart-scroll{border-radius:4p
 
 /* Main is programmatically focused after routing; interactive controls retain their focus rings. */
 main:focus{outline:none}
+
+/* v0.5 original research experience */
+.oe-discover{margin-bottom:24px}.oe-topic{display:flex;flex-direction:column;gap:8px;min-height:210px;transition:border-color .15s,box-shadow .15s}.oe-topic svg{height:76px;width:100%;background:var(--soft);color:var(--accent);border-radius:8px;padding:8px}.oe-topic h3{font-size:16px;line-height:1.35;margin:0}.oe-topic p{margin:0;font-size:13px}.oe-topic .oe-link{margin-top:auto;font-weight:650;color:var(--accent)}.oe-topic:hover{box-shadow:0 0 0 1px var(--accent)}.oe-help p{margin:10px 0 0}.nav-link,button,.buttonlike,select,input{min-height:36px}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}textarea:focus-visible{outline:3px solid var(--accent)}#main:focus{outline:none}.header-right button{min-width:40px}.table-wrap:focus-visible{outline:3px solid var(--accent)}@media(max-width:480px){.oe-discover .four{grid-template-columns:1fr}.oe-topic{min-height:0}.oe-topic svg{height:64px}.header-right .source-link{display:none}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
