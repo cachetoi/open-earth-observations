@@ -1,0 +1,9 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {impactCalculate} from '../public/js/impact-core.js';
+test('cohort, unresolved denominator and retained diversity',()=>{const r=impactCalculate([['USA','a',2],['USA','b',3],['USA','c',5],['CAN','a',9]],['USA'],['a'],['b'])[0];assert.deepEqual(r,{code:'USA',retained:2,excluded:3,unresolved:5,total:10,exposure:.3,retainedDatasets:1})});
+test('overlap rejected',()=>assert.throws(()=>impactCalculate([],[],['a'],['a'])));
+test('no positive records is not an active country',()=>assert.deepEqual(impactCalculate([['USA','a',0]],['USA'],[],[]),[]));
+import {impactPublicEvidence,validateImpactBrief} from '../public/js/impact-core.js';
+test('reconciled public snapshot has 104 attributable active codes and 10 unknown records',()=>{const {rows}=impactPublicEvidence;assert.equal(rows.reduce((s,r)=>s+r[2],0),20532344);assert.equal(rows.filter(r=>r[0]==='UNKNOWN').reduce((s,r)=>s+r[2],0),10);assert.equal(new Set(rows.filter(r=>r[0]!=='UNKNOWN'&&r[2]>0).map(r=>r[0])).size,104);assert.equal(new Set(rows.map(r=>r[0]+'|'+r[1])).size,rows.length)});
+test('malformed briefing rejected',()=>assert.throws(()=>validateImpactBrief({schemaVersion:1},[])));
+import {briefingMetrics} from '../public/js/impact-core.js';
+test('briefing metrics count affected countries, not records, and exclude inactive from active denominator',()=>{const row=(n,f,e,a=true)=>({Period:'12 months','Artemis roster member':a,'Records retrieved':n,'Mapped featured families':f,'Provisionally non-featured records':e,'Unresolved records':0});assert.deepEqual(briefingMetrics({countries:[row(100,1,0),row(10,2,4),row(0,0,0),row(12,1,4,false)]},'12 months','Artemis x supplied GLOBE roster'),{roster:3,active:2,one:1,zero:0,exposed:1,unresolved:0,records:110})});
